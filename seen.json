@@ -1,31 +1,10 @@
 {
   "seen": {
-    "589208d8b3dc3b05": {
-      "ts": "2026-11-04T00:08:56+00:00",
-      "title": "2.1.318",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-318",
-      "source": "Claude Code changelog",
-      "big": false
-    },
     "https://openai.com/index/openai-to-acquire-pierre": {
       "ts": "2026-11-04T14:30:00+00:00",
       "title": "OpenAI to acquire Pierre Computer Company, Inc.",
       "link": "https://openai.com/index/openai-to-acquire-pierre",
       "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/daybreak-red-aws-govcloud": {
-      "ts": "2026-11-04T07:00:00+00:00",
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "link": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "source": "OpenAI News",
-      "big": true
-    },
-    "https://cohere.com/blog/embed-rerank-5-openrouter": {
-      "ts": "2026-11-04T00:00:00+00:00",
-      "title": "Embed 5 and Rerank 5 now on OpenRouter",
-      "link": "https://cohere.com/blog/embed-rerank-5-openrouter",
-      "source": "The Cohere Blog",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:176721346058345188": {
@@ -40,34 +19,6 @@
       "title": "Say it. Solve it. Powered by the all-new ColorOS 17, AI Mind Pilot brings proactive and ... - Facebook",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/OPPOPhilippines/posts/say-it-solve-itpowered-by-the-all-new-coloros-17-ai-mind-pilot-brings-proactive-/1132881919116630/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3hHDtgkhge8r7WUB8sik-8",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5901262828888002050": {
-      "ts": "2026-11-04T04:56:25+00:00",
-      "title": "ChatGPT (Work &amp; agent features) vs Manus (2026): pricing &amp; verdict | AgentVerdict",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://agentverdict.dev/compare/chatgpt-vs-manus/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3mwWnLWhdGxaI3NdApK1ZB",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:8497807251980473068": {
-      "ts": "2026-11-04T04:43:58+00:00",
-      "title": "Senior Accounting Manager | Dammam | JobLeads.com",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jobleads.com/sa/job/senior-accounting-manager--dammam--e30efed14097b5b975ecb091df2e4c0f5&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0HijtE1NLON9cKX3B3-lON",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:11135945671216030259": {
-      "ts": "2026-11-04T00:16:03+00:00",
-      "title": "<b>Manus AI</b> | 3D Logo - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/IEbdg-WnU3Y&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3lxK9hBTZoU_JWJuQ39c_Z",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://claude.com/blog/new-agents-and-products-claude-marketplace": {
-      "ts": "2026-11-04T00:00:00+00:00",
-      "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
-      "link": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
-      "source": "Claude Blog",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:3751874554254422465": {
@@ -89,62 +40,6 @@
       "title": "Manus Prompt Generator",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://prompt-generator.org/manus-ai-prompt/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0tmSUVEEccbn-hzofPQSiI",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:10083172725012197422": {
-      "ts": "2026-11-04T09:17:15+00:00",
-      "title": "OUR VOICES MATTER! : r/ManusOfficial - Reddit",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/ManusOfficial/comments/1xn4ype/our_voices_matter/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1ReRAsOVH3UeFSpSQvMa-m",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:6128633242085803641": {
-      "ts": "2026-11-04T08:15:23+00:00",
-      "title": "User Operation Specialist Intern - Careers at Manus",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://careers.manus.im/en/job/e7e35d63-9774-47f9-a36b-c537c11b82b5&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3E6Ku8UPJK3KdFg-p3JcyG",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:17734350991854402746": {
-      "ts": "2026-11-04T05:40:28+00:00",
-      "title": "Find YouTube Channels Like Automate with Marc | AI Aut...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.channelslike.com/%40automatewithmarc&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3pB1F3gRBPI02FKtJch9eL",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:14609506960779586641": {
-      "ts": "2026-11-04T02:28:14+00:00",
-      "title": "Al Tech World on X: &quot;I don't understand why people aren't using AI agents yet. They can ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/aitechworld195/status/2117479882175447074&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw03DJHmklRD_HwTCaPtCX0C",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:898255353657536198": {
-      "ts": "2026-11-04T00:55:00+00:00",
-      "title": "JOIN OUR WHATSAPP COMMUNITY! : r/ManusOfficial - Reddit",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/ManusOfficial/comments/1xn82n1/join_our_whatsapp_community/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3v1js_a6ppYD3PSsDjesSK",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://openai.com/index/a-thousand-fewer-paths-to-root": {
-      "ts": "2026-11-04T08:00:00+00:00",
-      "title": "A thousand fewer paths to root",
-      "link": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/introducing-images-2-6": {
-      "ts": "2026-11-04T00:00:00+00:00",
-      "title": "Introducing Images 2.6",
-      "link": "https://openai.com/index/introducing-images-2-6",
-      "source": "OpenAI News",
-      "big": true
-    },
-    "https://openai.com/index/devrev-enterprise-self-service": {
-      "ts": "2026-11-04T00:00:00+00:00",
-      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-      "link": "https://openai.com/index/devrev-enterprise-self-service",
-      "source": "OpenAI News",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:16138936781824650832": {
@@ -5634,7 +5529,140 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://technext24.com/news/nigeria-90000-km-fibre-rollout-in-katsina/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0eTBR00G8Cunacbpy0_4vt",
       "source": "Google Alert - \"Manus AI\"",
       "big": true
+    },
+    "40e356f7df1b4cb5": {
+      "ts": "2026-12-03T20:22:06+00:00",
+      "title": "2.1.336",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-336",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "https://openai.com/business/customer-stories/pillsbury": {
+      "ts": "2026-12-03T08:00:00+00:00",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/": {
+      "ts": "2026-12-03T00:00:00+00:00",
+      "title": "Catch token misuse with Agent Anomaly Detection",
+      "link": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+      "source": "Google Developers Blog - AI",
+      "big": false
+    },
+    "https://windsurf.com/changelog#3.16.16#3.16.16": {
+      "ts": "2026-12-03T00:00:00+00:00",
+      "title": "Windsurf 3.16.16",
+      "link": "https://docs.devin.ai/desktop/changelog#v3-16-16",
+      "source": "Windsurf Changelog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:7650578376313738620": {
+      "ts": "2026-12-04T04:13:35+00:00",
+      "title": "It's a Cue by Manus invite — code QWKX4 Claim it on the official site cue.im - Threads",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.threads.com/%40meta.ai/post/Dgg0V6_E7kS/its-a-cue-by-manus-invite-code-qwkx-claim-it-on-the-official-site-cue-im-sign/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3zlKZ2pRnfQz4l8aLpuxLF",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16214393288789907487": {
+      "ts": "2026-12-04T02:08:10+00:00",
+      "title": "<b>Manus AI</b> Pro 12 Months - Coupon Code - ggsel",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://ggsel.net/en/catalog/product/manus-ai-pro-12-months-4-000-credits-monthly-coupon-code-your-account-full-warranty-105109340&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1UJPFMhvwOU2Ks8_kDDtfM",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1156811591506186481": {
+      "ts": "2026-12-04T01:25:47+00:00",
+      "title": "<b>Manus AI</b> Tutorial: 5 <b>Manus AI</b> Hacks You Never Knew Before | TikTok",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tiktok.com/%40user8565312580012/video/7715189714650664214&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2GBGlhax5Vsd5lbEXyBDd3",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10507389723812033420": {
+      "ts": "2026-12-04T00:09:19+00:00",
+      "title": "@manus carrying me thru this deadline fr - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DgdysRksJ-Y/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1cPs2Gw81vhO1Em-qEGsxN",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14011257352822440325": {
+      "ts": "2026-12-03T23:27:28+00:00",
+      "title": "<b>Manus AI</b>: Video, Slides &amp; Apps (universal) (120-640dpi) APKs - APKMirror",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.apkmirror.com/apk/butterfly-effect-pte-ltd/manus-ai/variant-%257B%2522arches_slug%2522%253A%255B%2522arm64-v8a%2522%252C%2522armeabi-v7a%2522%252C%2522x86_64%2522%255D%252C%2522dpis_slug%2522%253A%255B%2522120%2522%252C%2522160%2522%252C%2522213%2522%252C%2522240%2522%252C%2522320%2522%252C%2522480%2522%252C%2522640%2522%255D%257D/page/15/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0xH2g3d4FnjRqKhhZ-UVmF",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:30706402245263581": {
+      "ts": "2026-12-03T22:24:05+00:00",
+      "title": "AI Subscription Guides, Prices and Comparisons - The Token Jar",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://thetokenjar.com/blog&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2QWUato8ls7njQSJm2Jxip",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13037479376262029132": {
+      "ts": "2026-12-03T21:28:57+00:00",
+      "title": "Daily OT Security News: December 03, 2026",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://securityboulevard.com/2026/12/daily-ot-security-news-december-03-2026/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2Aj17du55yWm_gyyxgtl0Z",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12813016184528605083": {
+      "ts": "2026-12-03T19:30:08+00:00",
+      "title": "Blog, page 24 - Viktor",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://viktor.com/blog/page/24&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3_T26UNanrCA6tBBf-eL0V",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11867107606037949671": {
+      "ts": "2026-12-03T19:19:42+00:00",
+      "title": "Open Montage: The FREE AI Agent That Creates Videos! : r/AISEOInsider - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/AISEOInsider/comments/1yb40hl/open_montage_the_free_ai_agent_that_creates_videos/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1U1r-S2dsUn-wJulKxbD6W",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1126113697266590458": {
+      "ts": "2026-12-03T19:11:09+00:00",
+      "title": "The Mind Pilot Interface looks absolutely Stunning &amp; now we also have <b>Manus AI</b>..... - X",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/TECHINFOSOCIALS/status/2128543644055703621&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2OMmlLvIHc4tAXW94QZ4ou",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13651813544072394972": {
+      "ts": "2026-12-03T19:10:33+00:00",
+      "title": "The Best AI Tools You Can Use Right Now - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DMfnHjGLrlT4&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw262ypI8w3amNVtUBXiGWAI",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11172507244603206538": {
+      "ts": "2026-12-03T18:45:20+00:00",
+      "title": "OPlus Club on X: &quot;Mind Pilot gets <b>Manus AI</b> on OnePlus 15&quot; / X",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/OnePlusClub/status/2128475702316179725&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3kuUYBWD23Pocm73phz16S",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:7608264330063221350": {
+      "ts": "2026-12-03T16:16:25+00:00",
+      "title": "How to Create a Sticker Design in <b>Manus AI</b> - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DtwE8FJw8rgY&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0Yc0X-kaOiihvK-ps9-tEm",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14775596676686964580": {
+      "ts": "2026-12-03T14:33:41+00:00",
+      "title": "How to Run an AI Visibility Audit for Your Website | GetFoundAgent - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dal3osxt8Rek&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1UNEjprB4WPDsjW9dKo6-G",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:18281018333115101078": {
+      "ts": "2026-12-03T13:20:17+00:00",
+      "title": "Bitcoin fell 14 percent to a two-year low. No one has shown a quantum computer can break it",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://astig.ph/bitcoin-quantum-warning-two-year-low-2026/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2YNdOXrMpXZ73Iit2PTCQl",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
     }
   },
-  "last_digest_date": "2026-12-03"
+  "last_digest_date": "2026-12-04"
 }
