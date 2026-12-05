@@ -1,96 +1,5 @@
 {
   "seen": {
-    "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/": {
-      "ts": "2026-11-05T17:05:16+00:00",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "source": "Google DeepMind News",
-      "big": false
-    },
-    "https://mistral.ai/news/build-with-studio/": {
-      "ts": "2026-11-05T12:00:14+00:00",
-      "title": "Le Chonk brings the brains. Studio puts it to work.",
-      "link": "https://mistral.ai/news/build-with-studio",
-      "source": "Mistral AI News",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:4744569199207957312": {
-      "ts": "2026-11-05T15:29:52+00:00",
-      "title": "Make the Cut: Bouquet Making + Video Editing - Luma",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://luma.com/wyz4u8dr&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1PU1fP8Lu02MkqN7bsRKu1",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5288416384406852275": {
-      "ts": "2026-11-05T14:51:29+00:00",
-      "title": "15 AI Agents That Can Do Your Daily Tasks — So You Don't Have To! - Think Stack 101",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://thinkstack101.substack.com/p/15-ai-agents-that-can-do-your-daily&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1WyPXiyOoEi0JV4ZgqbIwx",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13608560716182740187": {
-      "ts": "2026-11-05T14:30:55+00:00",
-      "title": "Coin Bureau on X: &quot;The calm in the U.S.–China AI race is misleading. The tariff truce runs ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/coinbureau/status/2118327024502935767&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3_KTOSoGdYztwthVB8PPP0",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:12726647228767861396": {
-      "ts": "2026-11-05T14:03:03+00:00",
-      "title": "AI Funding (Oct 26–Nov 1): FuriosaAI, Bedrock Robotics Lead $2.43B Week",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://aifundingtracker.com/ai-funding-oct-26-nov-1-furiosaai-bedrock-robotics-lead-2-43b-week/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3J1H72hMYqaduW-o9xIkRT",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:331817437484509911": {
-      "ts": "2026-11-05T12:37:57+00:00",
-      "title": "Meta brings Conductor on board its model train - The Register",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theregister.com/ai-and-ml/2026/11/05/meta-brings-conductor-on-board-its-model-train/5307711&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1vWbT2eA81-lZn_OFs6owR",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15698687078213521439": {
-      "ts": "2026-11-05T11:48:20+00:00",
-      "title": "China's Robotics Companies Gain Global Spotlight at Web Summit 2026 - PanAsiaBiz",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://panasiabiz.com/118644/china-robotics-companies-web-summit-2026/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1rjNAPVCUygp89YtFwPar3",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13704567839525727882": {
-      "ts": "2026-11-05T10:27:06+00:00",
-      "title": "Meta acquires AI coding startup Conductor, signals push into dev tools | LavX News",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.lavx.hu/article/meta-acquires-ai-coding-startup-conductor-signals-push-into-dev-tools&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3b-Lu7Ju4iB7Bea949EnTQ",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:14740840748748346514": {
-      "ts": "2026-11-05T15:45:21+00:00",
-      "title": "Speakers | AI Engineer Shanghai 2026",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://ai.engineer/shanghai/2026/speakers&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw06D4ewU6bPkK1nu5hpl-iO",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:3737568984279585274": {
-      "ts": "2026-11-05T15:30:49+00:00",
-      "title": "How to Automate Daily Tasks with <b>Manus AI</b> - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DMtB6fjRcC9Y&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0oPt2J7a8bI5LC3xG8aRAO",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:11573483020673582014": {
-      "ts": "2026-11-05T13:42:43+00:00",
-      "title": "Why is Darius apologizing to a man who hasn't even moved?? These AI tools are so annoying",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/61589555943396/posts/why-is-darius-apologizing-to-a-man-who-hasnt-even-moved-these-ai-tools-are-so-an/122121770769318531/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1ghlNnhSe187f44N_iRQNt",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://openai.com/index/australian-universities-ai-native-graduates": {
-      "ts": "2026-11-05T17:00:00+00:00",
-      "title": "Australian universities are creating AI-native graduates",
-      "link": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "source": "OpenAI News",
-      "big": false
-    },
     "https://openai.com/index/cultfit-builds-with-codex": {
       "ts": "2026-11-05T20:00:00+00:00",
       "title": "Cult.fit builds operational muscle with Codex",
@@ -116,13 +25,6 @@
       "ts": "2026-11-05T19:38:11+00:00",
       "title": "그냥 그림 그렸더니 게임이 됐어! #Manus스케치게임#didyouknow #manuspartner #pr #fyp ...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/Nc6X-KE1T8M&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0CmPX21zef-wW86gHY3Afn",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:1052401330305967393": {
-      "ts": "2026-11-05T15:01:13+00:00",
-      "title": "This AI Website Turns ANY Idea Into a Playable Game! Build, customise and publish your own ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/61585971575817/videos/-this-ai-website-turns-any-idea-into-a-playable-game-build-customise-and-publish/2041473376516604/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3bchpvVf1USoVcPW9xakS7",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -5716,6 +5618,104 @@
       "ts": "2026-12-04T16:37:53+00:00",
       "title": "<b>Manus AI</b> for Data Analysis Training in Thimphu, Bhutan - ProgNXT",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://prognxt.com/events/manus-ai-for-data-analysis-training/bhutan%3Fmonth%3Ddecember-2026&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2Fy1kUkFx5Q-kAWponYzqL",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "https://www.anthropic.com/news/joint-statement-cryptography": {
+      "ts": "2026-12-05T00:00:00+00:00",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic News",
+      "big": false
+    },
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+      "ts": "2026-12-05T09:00:00+00:00",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15832338310894584920": {
+      "ts": "2026-12-05T16:11:15+00:00",
+      "title": "<b>Manus AI</b> built a FULL game and trailer... · DS TV - dutchstartup.ai",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.dutchstartup.ai/en/tv/manus-ai-built-a-full-game-and-trailer&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0t8r787cNG78ctelRgW8xI",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:7431792041219139025": {
+      "ts": "2026-12-05T15:13:07+00:00",
+      "title": "<b>Manus AI</b> built a FULL game and trailer... - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DJPbv050mJhQ&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0UOaWLD_oQSLg9JTJBJR_4",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12469014378768499951": {
+      "ts": "2026-12-05T12:56:33+00:00",
+      "title": "<b>Manus AI</b>: Video, Slides &amp; Apps 26.20.6 (120-640dpi) - APKMirror",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.apkmirror.com/apk/butterfly-effect-pte-ltd/manus-ai/manus-ai-video-slides-apps-26-20-6-release/manus-ai-video-slides-apps-26-20-6-android-apk-download/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2htl4iUe2QozV773-vmgcD",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1521616120216362125": {
+      "ts": "2026-12-05T12:55:07+00:00",
+      "title": "How To Claim <b>Manus AI</b> Free Credits #ai - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/dHC1NHDflvs&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3kjlNZp332W-GztPrA5EhS",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12774015306406452669": {
+      "ts": "2026-12-05T10:14:15+00:00",
+      "title": "<b>Manus Ai</b> Experience : r/AI_Tools_Land - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/AI_Tools_Land/comments/1yd8i0b/manus_ai_experience/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw22LIMZLbWJtv7NEa15wdar",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14761352864375163832": {
+      "ts": "2026-12-05T08:54:43+00:00",
+      "title": "$1000,000 Manus Credits For 72 Hours | Pinoy Internet and Technology Forums - PHCorner",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://phcorner.org/threads/2650301/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3Z6ujYFkyVEi3xX0BL3d2a",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9086531532025115199": {
+      "ts": "2026-12-05T08:52:50+00:00",
+      "title": "Best AI Tools to Research and Search the Web (2026): Free &amp; Paid | OSASAI",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://osasai.com/ai-tools-for/research-and-search&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2wmKAB5vvQXTlTZW63ev0_",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15759751723326787734": {
+      "ts": "2026-12-05T07:44:12+00:00",
+      "title": "Free AI Agent That Works While You Sleep (<b>Manus AI</b>) | Tool 3/30 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/OzpmpIDfcUQ&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1AJ2RJy0aCSPf3gZBQy1eK",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1861599517664522330": {
+      "ts": "2026-12-05T05:41:23+00:00",
+      "title": "Just Give This AI a Task and It Does Everything! <b>Manus AI</b> | Day 38 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/rsiA4qlY87s&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2hcf5NoyCOHW9xCQpYNdvX",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9225786991416459043": {
+      "ts": "2026-12-05T05:26:27+00:00",
+      "title": "AI Agents Archives - Page 51 of 51 - Superintelligence News - Artificial Intelligence News",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://superintelligencenews.com/category/applications/ai-agents/page/51/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1qNDzVQlaqt-zDJL8Q5s1c",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10111562122341587386": {
+      "ts": "2026-12-05T02:44:50+00:00",
+      "title": "<b>Manus AI</b> price in Pakistan – Plan guide | DigitalToolsPak",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://digitaltoolspak.com/tools/manus&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1QDUd51q_x5fRvpk80P6rd",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14948133485943453378": {
+      "ts": "2026-12-04T21:06:26+00:00",
+      "title": "DevZoneX – Telegram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://t.me/s/DevZoneX_channel%3Fbefore%3D176&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1zoi_0t2ThmARXjG5FGnRv",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
