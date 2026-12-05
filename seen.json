@@ -1,12 +1,5 @@
 {
   "seen": {
-    "tag:google.com,2013:googlealerts/feed:9867104624245638459": {
-      "ts": "2026-11-04T22:43:39+00:00",
-      "title": "AI Browser Agents (2026): 14 Tools, Prices &amp; Use Cases - AITeamGuide",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://aiteamguide.com/ai-agents/browser-agents/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2H9la8RQ5Hb2PhKvTz547I",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure": {
       "ts": "2026-11-05T02:00:00+00:00",
       "title": "Setting a new standard for responsible AI infrastructure",
@@ -77,34 +70,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:3624708109225805280": {
-      "ts": "2026-11-05T00:32:17+00:00",
-      "title": "<b>Manus AI</b> - Agent - ChatGlobal.com - Global AI Unified Gateway",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chatglobal.com/index.php%3F_a%3Dai_index%26f%3Ddetail%26id%3D24&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3Uh7SNvYy6yc5NlSUWT-ku",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:7009234571187908560": {
-      "ts": "2026-11-04T21:59:22+00:00",
-      "title": "<b>Manus - AI</b> Agent &amp; Automation App Icon Design &amp; Inspiration - Logoinspo",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.logoinspo.com/app-icons/manus-ai-agent-automation&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2AKbC5uNO2JE1PM3kSQoIt",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://claude.com/blog/introducing-personal-finance-in-claude": {
-      "ts": "2026-11-05T00:00:00+00:00",
-      "title": "Introducing Personal Finance in Claude",
-      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "source": "Claude Blog",
-      "big": true
-    },
-    "https://claude.com/blog/claude-enterprise-security-updates": {
-      "ts": "2026-11-05T00:00:00+00:00",
-      "title": "More visibility and control over Claude Enterprise for security teams",
-      "link": "https://claude.com/resources/articles/claude-enterprise-security-updates",
-      "source": "Claude Blog",
-      "big": false
-    },
     "https://openai.com/index/introducing-gpt-6-cyber": {
       "ts": "2026-11-05T09:00:00+00:00",
       "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
@@ -158,20 +123,6 @@
       "ts": "2026-11-05T08:00:00+00:00",
       "title": "Merge builds product and business tools with OpenAI technology",
       "link": "https://openai.com/index/merge-builds-with-openai",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/ads/customers/flipsnack": {
-      "ts": "2026-11-05T00:45:15+00:00",
-      "title": "Flipsnack grows product signups with conversion optimization",
-      "link": "https://openai.com/ads/customers/flipsnack",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/franklin-templeton": {
-      "ts": "2026-11-05T00:00:00+00:00",
-      "title": "Franklin Templeton uses OpenAI to support investment research",
-      "link": "https://openai.com/index/franklin-templeton",
       "source": "OpenAI News",
       "big": false
     },
@@ -5660,6 +5611,118 @@
       "ts": "2026-12-03T16:00:54+00:00",
       "title": "Still doing every step of your work manually? Getting AI agents to take on the repetitive ... - Facebook",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/LifelongLearningSG/videos/still-doing-every-step-of-your-work-manually-getting-ai-agents-to-take-on-the-re/1634239395110024/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw04MIQ0K6ZReLOAUZBiP48E",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "f199dd5b090ccd55": {
+      "ts": "2026-12-04T19:30:04+00:00",
+      "title": "2.1.337",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-337",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+      "ts": "2026-12-04T00:00:00+00:00",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://cohere.com/blog/the-cohere-effect": {
+      "ts": "2026-12-04T00:00:00+00:00",
+      "title": "The Cohere effect: researchers shape AI's understanding of humanity",
+      "link": "https://cohere.com/blog/the-cohere-effect",
+      "source": "The Cohere Blog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2770336738111783966": {
+      "ts": "2026-12-04T21:56:13+00:00",
+      "title": "Big News! <b>Manus AI</b> is giving away 100,000 free credits : r/toolsdeals - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/toolsdeals/comments/1yd0j5o/big_news_manus_ai_is_giving_away_100000_free/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0Rxc92Xh0ursNax4Pigk1b",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12419422078033563619": {
+      "ts": "2026-12-04T19:14:21+00:00",
+      "title": "This Free AI Agent Does Your Research For You (Part 14) - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/ZUGDzivezr8&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3EaG3EqI1AjXj-66iuJ37D",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2606328004106749353": {
+      "ts": "2026-12-04T19:08:23+00:00",
+      "title": "<b>Manus Ai</b> Pro - Kenter Tech — Premium AI Tools, Digital Subscriptions &amp; Software Store India",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://kentertech.in/product/a5f300df-717c-48c9-8c73-70fc41fab0e0&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2yENsHXu0DuBYe-gF4DsyM",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8933683250880313731": {
+      "ts": "2026-12-04T18:47:25+00:00",
+      "title": "Building a brand is about more than picking a logo and colors. With Manus, you can bring ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/Dgf298UEvLt/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3G9gMUCZb-yowyNXhJ86OA",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:3220465588343203061": {
+      "ts": "2026-12-04T15:30:13+00:00",
+      "title": "How to Create an Invoice Template in <b>Manus AI</b> - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DvvltyAHrmpk&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw16ASLyGFV7XsGnqk_gLgGv",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12635847598729405241": {
+      "ts": "2026-12-04T15:12:34+00:00",
+      "title": "What Apple, JetBrains &amp; Manus ACTUALLY Want From Godot - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DYq73Hx14Ozo&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2cSAXsAcXGmCndTTiLI3vb",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5960469927654579797": {
+      "ts": "2026-12-04T10:43:50+00:00",
+      "title": "Credit Optimizer v5 - Grok Build Directory",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://grok-build.directory/plugins/credit-optimizer-v5&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0c6lzxTEhk6_yGfytxhYqE",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13215311113142841387": {
+      "ts": "2026-12-04T08:23:34+00:00",
+      "title": "<b>Manus AI</b> - Past the Listing, and Where to Get It",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://lookpastthepitch.com/apps/manus-ai-239j/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3RlRjeXYNpiaRD6y6TtYhN",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:17160152586672308339": {
+      "ts": "2026-12-04T06:08:57+00:00",
+      "title": "Tenable warns AI and quantum tech could break corporate encryption faster than expected",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://astig.ph/tenable-post-quantum-cryptography-encryption-threats-2026/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1_1Ceuj7P7fX4zo4q6iJWP",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15487738576082605619": {
+      "ts": "2026-12-04T05:31:56+00:00",
+      "title": "AI Infrastructure &amp; Security Operations Engineer | Singapore | JobLeads.com",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jobleads.com/sg/job/ai-infrastructure-security-operations-engineer--singapore--e510ee3ceca993181c78bcf54719118d5&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1fw4v_Eflk7ebKLR-TnlRe",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13840040208268822849": {
+      "ts": "2026-12-04T04:01:02+00:00",
+      "title": "<b>Manus AI</b> Latest Version Free Download 2026 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLHwv3gF9AqQo&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3AQfPxO3g5hShEfpX-9LU7",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:6959722169550073620": {
+      "ts": "2026-12-04T02:43:08+00:00",
+      "title": "sandboxbreakpoint - GitHub",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://github.com/sandboxbreakpoint&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2ItbQNFgP_X1Q0KoPrgD2c",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5192108555690613015": {
+      "ts": "2026-12-04T02:09:04+00:00",
+      "title": "150 Credits For AI Generations : r/Referrallinks - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/Referrallinks/comments/1ycc643/150_credits_for_ai_generations/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3mdMv_wIArRKFx6vjI3nAx",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
