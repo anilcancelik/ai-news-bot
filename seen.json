@@ -1,33 +1,5 @@
 {
   "seen": {
-    "https://openai.com/index/cultfit-builds-with-codex": {
-      "ts": "2026-11-05T20:00:00+00:00",
-      "title": "Cult.fit builds operational muscle with Codex",
-      "link": "https://openai.com/index/cultfit-builds-with-codex",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:10184465519711290236": {
-      "ts": "2026-11-06T00:24:57+00:00",
-      "title": "Cue : r/ManusOfficial - Reddit",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/ManusOfficial/comments/1xoydjf/cue/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0KhO7NODWBdUzHAhxZ3k9H",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5629817649184754243": {
-      "ts": "2026-11-05T23:04:08+00:00",
-      "title": "Manus – a free workspace for visualising story proportions : r/IMadeThis - Reddit",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/IMadeThis/comments/1xotjv7/manus_a_free_workspace_for_visualising_story/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw29hG_suA2ZcktXMhTBHw9g",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:2883209775572527168": {
-      "ts": "2026-11-05T19:38:11+00:00",
-      "title": "그냥 그림 그렸더니 게임이 됐어! #Manus스케치게임#didyouknow #manuspartner #pr #fyp ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/Nc6X-KE1T8M&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0CmPX21zef-wW86gHY3Afn",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:11760258744978347511": {
       "ts": "2026-11-06T06:08:49+00:00",
       "title": "China blocks SoftBank's $5.4B takeover of ABB's robotics division, FT reports | Dealroom.co",
@@ -61,13 +33,6 @@
       "title": "Analyze Instagram with Claude and Metricool (+ Prompts)",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://metricool.com/analyze-instagram-claude/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw21bxLwZ5Jq0mjbH_Iep-51",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://developers.googleblog.com/agent-distraction/": {
-      "ts": "2026-11-06T00:00:00+00:00",
-      "title": "Agent Distraction",
-      "link": "https://developers.googleblog.com/agent-distraction/",
-      "source": "Google Developers Blog - AI",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:5741862126900090019": {
@@ -140,13 +105,6 @@
       "source": "OpenAI News",
       "big": false
     },
-    "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
-      "ts": "2026-11-06T00:00:00+00:00",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "source": "OpenAI News",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:9721646532498423044": {
       "ts": "2026-11-06T20:47:17+00:00",
       "title": "<b>Manus AI</b> Pricing and Plans Explained in 2026 (Step-by-Step Guide) - YouTube",
@@ -186,20 +144,6 @@
       "ts": "2026-11-06T07:26:52+00:00",
       "title": "Best AI Agents in 2026: 4 Tools Compared | WiseTechList",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://wisetechlist.com/best-ai-agents/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1Ev33dEB4qqFl3J2VWMzIo",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://windsurf.com/changelog#3.12.17#3.12.17": {
-      "ts": "2026-11-06T00:00:00+00:00",
-      "title": "Windsurf 3.12.17",
-      "link": "https://docs.devin.ai/desktop/changelog#v3-12-17",
-      "source": "Windsurf Changelog",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:10334835032648890073": {
-      "ts": "2026-11-05T20:44:28+00:00",
-      "title": "The best Al apps for 2026 GENERAL ASSISTANTS Claude ChatGPT Perplexity &lt;/&gt; DEVELOPMENT",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/groups/pypcom/posts/3089107148093000/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1uW9ian8OrPmHFiJ8y83hI",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -551,13 +495,6 @@
       "title": "Top Outlier AI Alternatives in 2026 | Best AI Tools",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.aibussinessguide.com/outlier-ai-alternatives/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3HPwueTsV1CmvOkZQ4OJa8",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://www.anthropic.com/research/components-of-agent-memory": {
-      "ts": "2026-11-06T00:00:00+00:00",
-      "title": "The components of agent memory",
-      "link": "https://www.anthropic.com/research/components-of-agent-memory",
-      "source": "Claude Blog",
       "big": false
     },
     "https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/": {
@@ -5716,6 +5653,48 @@
       "ts": "2026-12-04T21:06:26+00:00",
       "title": "DevZoneX – Telegram",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://t.me/s/DevZoneX_channel%3Fbefore%3D176&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1zoi_0t2ThmARXjG5FGnRv",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:7978338634767444728": {
+      "ts": "2026-12-05T17:43:10+00:00",
+      "title": "Expand to multi-line text block using \\n in an AI prompt : r/espanso - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/espanso/comments/1ydknrn/expand_to_multiline_text_block_using_n_in_an_ai/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw30JAWii8NV4gIfdPyDZAL_",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13965083344692117512": {
+      "ts": "2026-12-05T16:38:30+00:00",
+      "title": "Codia AI Comparisons — Studio, NoteSlide, PDF &amp; Code (2026)",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://codia.ai/vs&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw24XboU_8sbS7pw-qRZZeiH",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2758885399310255314": {
+      "ts": "2026-12-05T16:11:15+00:00",
+      "title": "Did AI Just Break EVERYTHING?? · DS TV - dutchstartup.ai",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.dutchstartup.ai/en/tv/did-ai-just-break-everything&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0NGyhj-cy8IxWeZ-QC5xU2",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:4563472078539887022": {
+      "ts": "2026-12-05T11:02:08+00:00",
+      "title": "OPPO Partners with Manus to Bring Agentic AI Experiences to Smartphones - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/raincheckblog/posts/oppo-partners-with-manus-to-bring-agentic-ai-experiences-to-smartphonesglobal-sm/1695533645917719/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0hnc5DudmAO6gCOebMPUj2",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16404853050034816488": {
+      "ts": "2026-12-05T05:11:50+00:00",
+      "title": "OpenAI's Vie McCoy Quits, Warns of 'Human Disempowerment' - FourWeekMBA",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://fourweekmba.com/ai-openais-vie-mccoy-quits-warns-of-human-disempowerment/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1r2jaxvPM2UAnn8hDTjQGu",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:55362722626797469": {
+      "ts": "2026-12-05T04:43:10+00:00",
+      "title": "elpepe200086/manus--ai — GitHub trending stats &amp; insights | Trendshift",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://trendshift.io/repositories/356300&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0Hi47wq1Ep-mw0ay79Oaur",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
