@@ -1,26 +1,5 @@
 {
   "seen": {
-    "tag:google.com,2013:googlealerts/feed:16752389292334267150": {
-      "ts": "2026-11-07T18:52:03+00:00",
-      "title": "Personal AI Agents: OpenClaw, Hermes &amp; 24/7 AI Employees - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLC4QJaxsfla0&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0wOMlwSRpa-IDdd974ghZ1",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:8716135741336875465": {
-      "ts": "2026-11-08T00:37:27+00:00",
-      "title": "Manus Pricing 2026: Plans, Credits, Costs - TwitterAPI.io",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://twitterapi.io/blog/manus-pricing&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2Nd5pCHw9UMYvL8IaiOgji",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13300690857326463954": {
-      "ts": "2026-11-07T23:00:21+00:00",
-      "title": "Use <b>Manus AI</b> to connect tools, automate tasks and boost productivity. The future is AI! - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/kaMC2CCjG8Y&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw132LC---XXUbdbYKaqOw4n",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:13095265270617499366": {
       "ts": "2026-11-08T10:44:25+00:00",
       "title": "Hermes vs Manus: Complete Guide (2026) | AI Profit Boardroom Blog",
@@ -46,13 +25,6 @@
       "ts": "2026-11-08T09:58:41+00:00",
       "title": "A-Z Apps - Krain AI",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://airdrop.krain.ai/browse%3Fsort%3Dname%26tag%3DMobile%26page%3D71&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw25H93ArNLZ7lBTZHYTtbEk",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5743619814214737717": {
-      "ts": "2026-11-08T05:54:35+00:00",
-      "title": "Dark Terminal vs Manus (2026): honest comparison",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://darkterminal.app/vs/manus&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2KZnCgjtuiv4Ip6D4LdaMS",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -96,13 +68,6 @@
       "title": "This video was edited with <b>Manus! #ai</b> #manus #lifehack - YouTube",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/lXCvJ9LICvw&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1AFZSuWL4Gs4OiYYRhoWam",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://windsurf.com/changelog#3.12.32#3.12.32": {
-      "ts": "2026-11-08T00:00:00+00:00",
-      "title": "Windsurf 3.12.32",
-      "link": "https://docs.devin.ai/desktop/changelog#v3-12-32",
-      "source": "Windsurf Changelog",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:6425669267058729892": {
@@ -5716,6 +5681,76 @@
       "ts": "2026-12-06T03:35:23+00:00",
       "title": "Aura AI - YouTube",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/channel/UCIT-yvZzCbAPGtKH82xn6Ow/about&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw05ZElB2oN5Fr4C-rh3J5il",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "5bde231fa4443efb": {
+      "ts": "2026-12-07T21:28:23+00:00",
+      "title": "2.1.339",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-339",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:6631125653414885207": {
+      "ts": "2026-12-08T01:00:46+00:00",
+      "title": "manus #1 slides | <b>Manus AI</b> - LinkedIn",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/manus-im_manus-1-slides-activity-7535741372402745344-PkqP&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw21e9h1qHYwVhaEqfmYYIOu",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2524790679191971044": {
+      "ts": "2026-12-08T00:23:29+00:00",
+      "title": "Find 265+ Curated AI Tools Faster on CubeSites by Category - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/IkramRana.aiautomation/posts/find-curated-ai-tools-faster-with-cubesites-a-directory-featuring-over-265-revie/122150344923216756/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw14HwoaYX83TBYFpSUiguNG",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2948059762512926668": {
+      "ts": "2026-12-08T00:09:17+00:00",
+      "title": "NSFW image and video generations : r/TopAITools4U - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/TopAITools4U/comments/1yfisi4/nsfw_image_and_video_generations/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw24BbV2WyhvNx1nl982f8uo",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16628542025308106191": {
+      "ts": "2026-12-07T21:18:03+00:00",
+      "title": "Powerful Website You Should Know Part 549 Use the best AI agent <b>Manus AI</b> to build ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/1uQbLsO0Gd8&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1w95G1bMkiEb3SyUZ404G_",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:355052975661182027": {
+      "ts": "2026-12-07T18:00:36+00:00",
+      "title": "Manus 2.0 Ranks #1 on DesignArena's Slides Leaderboard - t.co / X",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://t.co/iMf0i7U7ui&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1AWvULe9xtKgtHMRndBWOy",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9988895164041845697": {
+      "ts": "2026-12-07T17:40:41+00:00",
+      "title": "Michele Catasta | Web Summit Qatar, Doha",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://qatar.websummit.com/attendees/lis25/4cc4ed5f-28d4-4051-bed1-8519a355543a/michele-catasta/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw350QE8Bo1LYqNP9gu1-Xd6",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5296214012315912980": {
+      "ts": "2026-12-07T17:11:35+00:00",
+      "title": "Coco Feng: Latest Articles, Analysis and Profile | South China Morning Post",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.scmp.com/author/coco-feng%3Fpage%3D6&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw08oNIXRwjMa_zEHrVMlUbP",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:18379196507418089859": {
+      "ts": "2026-12-07T16:11:04+00:00",
+      "title": "Manus 2.0 Ranks #1 on DesignArena's Slides Leaderboard",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://manus.im/uk/blog/manus-design-arena-slides&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3i12JTgHCTFyfG32oNY8Ah",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:863387096003565921": {
+      "ts": "2026-12-07T10:17:59+00:00",
+      "title": "<b>Manus AI</b> Credits - Basefy",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://basefy.io/en/p/manus-ai-credits-2&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2MPPXJoIDSjvpHPl3o49lL",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
