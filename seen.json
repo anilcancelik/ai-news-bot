@@ -1,47 +1,5 @@
 {
   "seen": {
-    "c95ab2af571a534e": {
-      "ts": "2026-11-09T20:24:45+00:00",
-      "title": "2.1.321",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-321",
-      "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://openai.com/index/chatgpt-enterprise-aws-marketplace": {
-      "ts": "2026-11-09T19:00:00+00:00",
-      "title": "ChatGPT Enterprise now available in AWS Marketplace",
-      "link": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "source": "OpenAI News",
-      "big": true
-    },
-    "tag:google.com,2013:googlealerts/feed:7177273263040833151": {
-      "ts": "2026-11-09T19:48:23+00:00",
-      "title": "China's robots, AI agents and Nvidia probe: Web Summit 2026 Opens in Lisbon",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://ca.news.yahoo.com/chinas-robots-ai-agents-nvidia-191312259.html&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3QZ2_tA1zPtJKSZK5W-Bp9",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:11770329004860536120": {
-      "ts": "2026-11-09T19:36:01+00:00",
-      "title": "Comment “Manus” and I'll send you 1,000 free credits This video you're watching right ... - Facebook",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/maverickgpt/posts/comment-manus-and-ill-send-you-1000-free-credits-this-video-youre-watching-right/122155115283099080/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1YVUwb-a3UIBA7S9QtK65z",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:4013238216229860213": {
-      "ts": "2026-11-09T18:54:00+00:00",
-      "title": "AI Agents - Fello AI - Page 2",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://felloai.com/tag/ai-agents/2/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1isZn8dy_YV4O2EpcPvKOf",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "cad402f7eb6f086e": {
-      "ts": "2026-11-10T03:18:49+00:00",
-      "title": "2.1.322",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-322",
-      "source": "Claude Code changelog",
-      "big": false
-    },
     "https://openai.com/index/closing-ai-guidance-gap-education": {
       "ts": "2026-11-10T09:00:00+00:00",
       "title": "Closing the AI guidance gap in education",
@@ -49,52 +7,10 @@
       "source": "OpenAI News",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:6949657042662874555": {
-      "ts": "2026-11-10T06:16:23+00:00",
-      "title": "This AI cartoon got 58M views. Made it with <b>Manus AI</b> #manuspartner #manusvideoeditor #newyork",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/BHRaQP4hkZE&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2vygW7J7Edz4H6FvLylZ9e",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:11306297582849971915": {
-      "ts": "2026-11-10T05:34:04+00:00",
-      "title": "What does &quot;Manual Intelligence&quot; mean in AI development? - Facebook",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/groups/aisaas/posts/4689383948047650/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1XidhHqoAju6leR1_teGFQ",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:16744195456698672141": {
-      "ts": "2026-11-10T01:06:35+00:00",
-      "title": "How To Add Payment Method On <b>Manus Ai</b> - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D0iQ_pyM6_YI&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2hBzrpdR5Fm7DQs2xg_FGn",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:16638097052216631524": {
-      "ts": "2026-11-10T01:00:17+00:00",
-      "title": "Claude app hits 5 million users in South Korea, up tenfold year over year - CHOSUNBIZ",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chosun.com/en/en-it/2026/11/10/2U5L6LPOMFAZZNH7PVMFDA7RFE/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0ku_1X2WNrhLeHHbWc3D6u",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://www.anthropic.com/news/roadshow-launch": {
-      "ts": "2026-11-10T00:00:00+00:00",
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "link": "https://www.anthropic.com/news/roadshow-launch",
-      "source": "Anthropic News",
-      "big": true
-    },
     "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life": {
       "ts": "2026-11-10T12:00:00+00:00",
       "title": "Helping caregivers use AI in everyday life",
       "link": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/ai-effect-on-freelance-work": {
-      "ts": "2026-11-10T07:00:00+00:00",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "link": "https://openai.com/index/ai-effect-on-freelance-work",
       "source": "OpenAI News",
       "big": false
     },
@@ -111,13 +27,6 @@
       "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
       "source": "Google DeepMind News",
       "big": true
-    },
-    "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/": {
-      "ts": "2026-11-09T19:51:47+00:00",
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "source": "Google DeepMind News",
-      "big": false
     },
     "tag:google.com,2013:googlealerts/feed:4142740518877975061": {
       "ts": "2026-11-10T14:52:47+00:00",
@@ -168,75 +77,12 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:7048706899891987933": {
-      "ts": "2026-11-10T04:04:00+00:00",
-      "title": "Four Days, 157 Countries, and Korean Startups Knocking on Europe's Door Through SBA's ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://kr.aving.net/news/articleViewAmp.html%3Fidxno%3D1816753&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3Z3Ezfh4XSiLN7Uk1ztX6N",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:10510140271344491341": {
-      "ts": "2026-11-10T03:55:28+00:00",
-      "title": "Inception Point AI: Ikigo cy'ubwenge bw'ubukorano gihanga abantu babarirwa mu bihumbi ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://quasa.io/rw/video/inception-point-ai-ikigo-cyubwenge-bwubukorano-gihanga-abantu-babarirwa-mu-bihumbi-bayobora-ibiganiro-bya-podikasiti&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3gIskNuiSsfZb2hWbMg8GU",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:12579174587424271545": {
-      "ts": "2026-11-09T23:16:08+00:00",
-      "title": "<b>Manus AI</b> Archives - Jittipong",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://jittipong.com/tag/manus-th/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2BiMQVnyQpfx8amPv0g0Ag",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:14579444639719609989": {
-      "ts": "2026-11-09T21:23:42+00:00",
-      "title": "Are traditional tech roles dead? At #WebSummit, Tao Zhang of <b>Manus AI</b> revealed that ... - Facebook",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/WebSummitHQ/videos/are-traditional-tech-roles-dead-at-websummit-tao-zhang-of-manus-ai-revealed-that/962346473302035/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw28-xKUdW1sYWV6UxTPyaQt",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://claude.com/blog/sheets-whiteboards-data": {
-      "ts": "2026-11-10T00:00:00+00:00",
-      "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
-      "link": "https://claude.com/resources/articles/sheets-whiteboards-data",
-      "source": "Claude Blog",
-      "big": true
-    },
-    "https://claude.com/blog/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors": {
-      "ts": "2026-11-10T00:00:00+00:00",
-      "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
-      "link": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
-      "source": "Claude Blog",
-      "big": false
-    },
-    "https://claude.com/blog/interactive-connectors-full-tool": {
-      "ts": "2026-11-10T00:00:00+00:00",
-      "title": "Your apps can now open in Claude, and Claude can work in them",
-      "link": "https://claude.com/resources/articles/interactive-connectors-full-tool",
-      "source": "Claude Blog",
-      "big": false
-    },
-    "https://claude.com/blog/how-curative-is-building-a-national-provider-network-with-agents-on-claude": {
-      "ts": "2026-11-10T00:00:00+00:00",
-      "title": "How Curative is building a national provider network with agents on Claude",
-      "link": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
-      "source": "Claude Blog",
-      "big": false
-    },
     "https://openai.com/index/introducing-businesses-chatgpt": {
       "ts": "2026-11-10T10:00:00+00:00",
       "title": "Introducing Businesses in ChatGPT",
       "link": "https://openai.com/index/introducing-businesses-chatgpt",
       "source": "OpenAI News",
       "big": true
-    },
-    "https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/": {
-      "ts": "2026-11-10T00:00:00+00:00",
-      "title": "On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery",
-      "link": "https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/",
-      "source": "Google Developers Blog - AI",
-      "big": false
     },
     "tag:google.com,2013:googlealerts/feed:6026006903237621278": {
       "ts": "2026-11-10T20:51:17+00:00",
@@ -284,13 +130,6 @@
       "ts": "2026-11-10T08:00:00+00:00",
       "title": "Singapore Airlines elevates travel & work with OpenAI technology",
       "link": "https://openai.com/index/singapore-airlines-travel-work",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/cogent-security": {
-      "ts": "2026-11-10T00:00:00+00:00",
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "link": "https://openai.com/index/cogent-security",
       "source": "OpenAI News",
       "big": false
     },
@@ -5774,7 +5613,126 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/MiniMax_AI/comments/1yg5vv0/a_place_to_share_minimax_ai_video_prompts_with/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw24EiLEk0bg0BA5KW8QELFj",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
+    },
+    "2994c6b377229d98": {
+      "ts": "2026-12-10T00:09:49+00:00",
+      "title": "2.1.341",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-341",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "https://claude.com/blog/explore-artifacts": {
+      "ts": "2026-12-09T00:00:00+00:00",
+      "title": "Find and build on artifacts your coworkers share",
+      "link": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://claude.com/blog/async-tools": {
+      "ts": "2026-12-09T00:00:00+00:00",
+      "title": "Keep agents working while they wait for tools",
+      "link": "https://claude.com/resources/articles/async-tools",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://openai.com/index/violence-interventions-in-chatgpt": {
+      "ts": "2026-12-09T18:00:00+00:00",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+      "ts": "2026-12-09T09:00:00+00:00",
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/": {
+      "ts": "2026-12-09T00:00:00+00:00",
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "link": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "source": "Google Developers Blog - AI",
+      "big": true
+    },
+    "https://windsurf.com/changelog#3.17.16#3.17.16": {
+      "ts": "2026-12-09T00:00:00+00:00",
+      "title": "Windsurf 3.17.16",
+      "link": "https://docs.devin.ai/desktop/changelog#v3-17-16",
+      "source": "Windsurf Changelog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10132092375772188415": {
+      "ts": "2026-12-09T22:02:05+00:00",
+      "title": "Meta rolls out unified single login system for Facebook, Instagram, and hardware devices",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://dailytimes.com.pk/1593534/meta-rolls-out-unified-single-login-system-for-facebook-instagram-and-hardware-devices/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2QYzHSbKREUfhS6ZPVyLOK",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:17656991836778459275": {
+      "ts": "2026-12-09T21:06:10+00:00",
+      "title": "Blog, page 26 - Viktor",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://viktor.com/blog/page/26&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1ogayQ3n0zUXlLOX9dZqyl",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1318119380475074329": {
+      "ts": "2026-12-09T20:28:59+00:00",
+      "title": "<b>Manus AI</b>: What We Know So Far | The $500M Raise After the Meta Breakup - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D9atky38Z2ZI&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2W9VXUfdBtHoriEzESkbj_",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1427906051054245742": {
+      "ts": "2026-12-09T19:58:43+00:00",
+      "title": "China expands its toolbox for controlling AI technology | Merics",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://merics.org/en/comment/china-expands-its-toolbox-controlling-ai-technology&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0KuKfdRoB3A-dQ0ijQxFsZ",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9006278598279941823": {
+      "ts": "2026-12-09T19:50:08+00:00",
+      "title": "Comment “dot” and I'll send you the link and full guide to set up your own useful AI Agent ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/takigptai/videos/comment-dot-and-ill-send-you-the-link-and-full-guide-to-set-up-your-own-useful-a/1135541999379488/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw04JmIoZpdWRbQFpQ4boTK8",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12973882383353927825": {
+      "ts": "2026-12-09T18:37:42+00:00",
+      "title": "<b>Manus AI</b> Latest Version Free Download 2026 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLLnSO4o9T3cY&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3u2y2Pd5N-dSLiZTkGSR1N",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11425978720781480446": {
+      "ts": "2026-12-09T18:13:39+00:00",
+      "title": "US-China tech competition splits into three controlled tiers | Taiwan News | Dec. 9, 2026 14:08",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.taiwannews.com.tw/en/news/6485942&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0k0rUrIonZhHG8TNSP6Taa",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8393858294561433432": {
+      "ts": "2026-12-09T16:37:44+00:00",
+      "title": "Overland AI Raises $360M Series B at $1.5B Valuation to Scale Autonomous Military Vehicles",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.citybiz.co/article/944036/overland-ai-raises-360m-series-b-at-1-5b-valuation-to-scale-autonomous-military-vehicles/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0VwQyQJJ04VMLvT8859IdS",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15120921493304923500": {
+      "ts": "2026-12-09T16:33:53+00:00",
+      "title": "Next Level Of Ai - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/next-level-of-ai/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1Y9Pd83cOT0JJOHtAQj4Ti",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16222567228293299662": {
+      "ts": "2026-12-09T11:09:25+00:00",
+      "title": "Onto Innovation xStock Price, ONTOX Price, Live Charts, and Marketcap - Coinbase",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.coinbase.com/en-de/price/onto-innovation-xstock-hyperliquid-0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0dssdiNVH0gYDm6-31X26k",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
     }
   },
-  "last_digest_date": "2026-12-09"
+  "last_digest_date": "2026-12-10"
 }
