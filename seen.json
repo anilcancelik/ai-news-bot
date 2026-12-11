@@ -1,122 +1,10 @@
 {
   "seen": {
-    "https://openai.com/index/closing-ai-guidance-gap-education": {
-      "ts": "2026-11-10T09:00:00+00:00",
-      "title": "Closing the AI guidance gap in education",
-      "link": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life": {
-      "ts": "2026-11-10T12:00:00+00:00",
-      "title": "Helping caregivers use AI in everyday life",
-      "link": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://deepmind.google/blog/gemini-4-carbon-is-now-available/": {
-      "ts": "2026-11-10T16:03:47+00:00",
-      "title": "Gemini 4 Carbon is now available",
-      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "source": "Google DeepMind News",
-      "big": true
-    },
-    "https://deepmind.google/blog/introducing-alphaproof-code/": {
-      "ts": "2026-11-10T12:02:28+00:00",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "source": "Google DeepMind News",
-      "big": true
-    },
-    "tag:google.com,2013:googlealerts/feed:4142740518877975061": {
-      "ts": "2026-11-10T14:52:47+00:00",
-      "title": "Casey Lau's Post - LinkedIn",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/caseylau_thrilled-to-have-been-asked-to-do-the-first-activity-7525690610952019968-ELme&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0idhuGIbrhmWOoRzv-aTLS",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5415700073691329339": {
-      "ts": "2026-11-10T13:56:26+00:00",
-      "title": "&quot;It's just a Claude wrapper.&quot; The comment… | Alex Banks - LinkedIn",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/a-banks_your-ai-company-is-just-a-wrapper-but-thats-activity-7525905421535133696-Xsig&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw225Rqj4WEV6bfziAvD9Z6Y",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:17708215977273858275": {
-      "ts": "2026-11-10T12:26:27+00:00",
-      "title": "The Crunchbase Unicorn Board Tops 1900 Companies In October, With 34 Companies Joining",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.crunchbase.com/venture/october-2026-unicorn-board-gains-34-tops-1900-ai-defense/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1u34KwDailhE4MqInw9ZPg",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:18437599226140877260": {
-      "ts": "2026-11-10T12:21:47+00:00",
-      "title": "From Seeing to Doing: Samsung Alum's Enhans Brings Enterprise Agentic AI to Web Summit 2026",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://tech.einnews.com/pr_news/955738951/from-seeing-to-doing-samsung-alum-s-enhans-brings-enterprise-agentic-ai-to-web-summit-2026&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw21sC22Bt-wj5aFCyu4V2FG",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5995422614888242342": {
-      "ts": "2026-11-10T11:04:18+00:00",
-      "title": "China touts tech, AI cred at world Web Summit | AFP.com",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.afp.com/en/china-touts-tech-ai-cred-world-web-summit&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw34HyGGSxjD76x1MdNMUS-n",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13070840661180768211": {
-      "ts": "2026-11-10T09:09:30+00:00",
-      "title": "N8n Vs <b>Manus AI</b>: Full Comparison &amp; How To Choose (2026) - TeraBox Blog",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://blog.terabox.com/ai/n8n-vs-manus-ai/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0KosD1jScZbQGQ5t2Xj5Aa",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:432507782363729391": {
-      "ts": "2026-11-10T08:21:54+00:00",
-      "title": "Using <b>Manus Ai</b> To Do Payphone - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/L7K_A_A7FKc&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3liG7seHcnIWvc3CreHsmr",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://openai.com/index/introducing-businesses-chatgpt": {
-      "ts": "2026-11-10T10:00:00+00:00",
-      "title": "Introducing Businesses in ChatGPT",
-      "link": "https://openai.com/index/introducing-businesses-chatgpt",
-      "source": "OpenAI News",
-      "big": true
-    },
-    "tag:google.com,2013:googlealerts/feed:6026006903237621278": {
-      "ts": "2026-11-10T20:51:17+00:00",
-      "title": "Grok, Claude and Que users can't afford their Ai Bill, so MUSE AI is the winner - Reddit",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/MuseAgent/comments/1xspuoh/grok_claude_and_que_users_cant_afford_their_ai/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3lcrYF2STgyTeeZFA76xD1",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:4693674359523762154": {
-      "ts": "2026-11-10T13:03:25+00:00",
-      "title": "<b>manus ai</b>｜免費在線觀看– Apps on Google Play",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://teknologipendidikan.fkip.uns.ac.id/store/apps/details/%3Fid%3Dmanus%2520ai%25EF%25BD%259C%25E5%2585%258D%25E8%25B2%25BB%25E5%259C%25A8%25E7%25B7%259A%25E8%25A7%2580%25E7%259C%258B%26hl%3Den&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3FD7aX96vyA-MtKhSq2wWv",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "https://openai.com/index/gilbert-tobin-sam-nickless": {
       "ts": "2026-11-12T00:00:00+00:00",
       "title": "Gilbert + Tobin rethinks the business of law with AI",
       "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
       "source": "OpenAI News",
-      "big": false
-    },
-    "https://cursor.com/blog/projects-multiplayer": {
-      "ts": "2026-11-10T12:00:00+00:00",
-      "title": "Cursor Projects is now multiplayer",
-      "link": "https://cursor.com/blog/projects-multiplayer",
-      "source": "Cursor Blog",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15435953419855868154": {
-      "ts": "2026-11-10T16:24:32+00:00",
-      "title": "AI Pricing - Fello AI - Page 3",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://felloai.com/tag/ai-pricing/3/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1P9hvUwzmIHbKmIsraaTHC",
-      "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
     "https://openai.com/index/chatgpt-plus-for-veterans": {
@@ -126,32 +14,11 @@
       "source": "OpenAI News",
       "big": false
     },
-    "https://openai.com/index/singapore-airlines-travel-work": {
-      "ts": "2026-11-10T08:00:00+00:00",
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "link": "https://openai.com/index/singapore-airlines-travel-work",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:3166934755917006342": {
-      "ts": "2026-11-10T13:01:07+00:00",
-      "title": "Blog | Caroline Atieno, Real Estate Virtual Assistant",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://carolinerealtyva.com/blog/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1cBpuGRTEsnsGXIRpvL6QO",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
       "ts": "2026-11-11T15:00:15+00:00",
       "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
       "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
       "source": "Google DeepMind News",
-      "big": false
-    },
-    "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/": {
-      "ts": "2026-11-11T00:00:00+00:00",
-      "title": "A2UI 1.0: Build delightful, fast, reliable, agentic experiences",
-      "link": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
-      "source": "Google Developers Blog - AI",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:4395749309360157405": {
@@ -224,13 +91,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "https://openai.com/index/jiostar-vijay-seshadri": {
-      "ts": "2026-11-11T00:00:00+00:00",
-      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "link": "https://openai.com/index/jiostar-vijay-seshadri",
-      "source": "OpenAI News",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:10558962058534041032": {
       "ts": "2026-11-11T17:44:34+00:00",
       "title": "The ONLY Manus 2.0 Tutorial You Need in 2027 - YouTube",
@@ -256,20 +116,6 @@
       "ts": "2026-11-11T00:34:32+00:00",
       "title": "Cue by Manus : téléchargement et installation gratuits sous Windows | Microsoft Store",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.microsoft.com/fr-be/p/cue-by-manus/9pdxfbwzntnj&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0AN6pj_yUfZo-N8m-CvNuL",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:17505906147808432132": {
-      "ts": "2026-11-10T23:18:43+00:00",
-      "title": "<b>Manus AI</b> Browser Operator extension Image - Chrome Geek",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chromegeek.com/best-ai-extensions-for-chrome/06-manus-ai/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw01X631rCq9v_9Vk95Bo8YR",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5101275117287616024": {
-      "ts": "2026-11-10T22:37:13+00:00",
-      "title": "Hottest on the tape - Pulse — quantified AI &amp; GitHub",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://ximpulso.com/%3Frepo%3Djailsonbronk21-sketch%252Fdeepseek-r1-failover-vcc&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1Tj1gp-Um9MmDSdjbimz0b",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -503,13 +349,6 @@
       "link": "https://openai.com/index/introducing-chatgpt-wallet",
       "source": "OpenAI News",
       "big": true
-    },
-    "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/": {
-      "ts": "2026-11-10T11:13:04+00:00",
-      "title": "Opening the datasets behind our AI weather models",
-      "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "source": "Google DeepMind News",
-      "big": false
     },
     "https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic": {
       "ts": "2026-11-13T00:00:00+00:00",
@@ -5730,6 +5569,181 @@
       "ts": "2026-12-09T11:09:25+00:00",
       "title": "Onto Innovation xStock Price, ONTOX Price, Live Charts, and Marketcap - Coinbase",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.coinbase.com/en-de/price/onto-innovation-xstock-hyperliquid-0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0dssdiNVH0gYDm6-31X26k",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "34ee335819c1f02a": {
+      "ts": "2026-12-10T22:11:56+00:00",
+      "title": "2.1.345",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-345",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "https://claude.com/blog/claude-duet-waitlist-lifted": {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "Work has a new rhythm with Claude Duet",
+      "link": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://www.anthropic.com/research/multi-agent-governance": {
+      "ts": "2026-12-09T00:00:00+00:00",
+      "title": "The political economy of multi-agent governance",
+      "link": "https://www.anthropic.com/research/multi-agent-governance",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://openai.com/index/investing-in-san-francisco-housing": {
+      "ts": "2026-12-10T15:00:00+00:00",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://openai.com/index/honoring-human-rights-defenders": {
+      "ts": "2026-12-10T14:00:00+00:00",
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://openai.com/policies/au-privacy-information": {
+      "ts": "2026-12-10T12:00:00+00:00",
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+      "ts": "2026-12-10T08:00:00+00:00",
+      "title": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
+      "ts": "2026-12-10T17:06:40+00:00",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind News",
+      "big": false
+    },
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": {
+      "ts": "2026-12-10T13:59:25+00:00",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind News",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15609895620394330889": {
+      "ts": "2026-12-10T18:14:10+00:00",
+      "title": "RELOX AI on X: &quot;Manus now plans longer videos the way creators do",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/Relox_AI/status/2130998603741290661&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0yzQdK32zDsCQyEVMlQQ3M",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8801403099541964995": {
+      "ts": "2026-12-10T18:14:10+00:00",
+      "title": "RELOX AI on X: &quot;By popular request, Manus Slides now creates PowerPoint files by default ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/Relox_AI/status/2131027393833832670&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3zebAYzctRW9Sj9OMitYlA",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:6924622700866223607": {
+      "ts": "2026-12-10T16:03:58+00:00",
+      "title": "LinkedIn Cofounder: 2027 Will Be a “Cyber Hurricane,” and It's Already Started - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DX1rSrsgZ7QE&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3yXDHsYR-Le1vJ1X1HBLlj",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14006723572221445455": {
+      "ts": "2026-12-10T15:54:32+00:00",
+      "title": "Web Summit Hits Record €100M+ Revenue As Profits Triple - Mena FN",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://menafn.com/1112094898/Web-Summit-Hits-Record-100M-Revenue-As-Profits-Triple&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0lDj-qTrQ7SMkG622VrqAG",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14671884006405374591": {
+      "ts": "2026-12-10T15:08:39+00:00",
+      "title": "used ai to make a jindle jailbreak : r/AIcodingprojects - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/AIcodingprojects/comments/1yhit84/used_ai_to_make_a_jindle_jailbreak/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1o9BRx5FUUGkZAWWJ4NPpG",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8050931560651974191": {
+      "ts": "2026-12-10T15:02:41+00:00",
+      "title": "<b>Manus AI</b>: The Agent That Does the Work for You - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/irypJmQAJZM&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0lSs5V-nUsrTtBYDtnvHK3",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:3224752230227564311": {
+      "ts": "2026-12-10T12:48:01+00:00",
+      "title": "Made with <b>Manus AI</b> #MiloAndKiki #CuteAnimals #3DAnimation #BabyBunny - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/9pi1acxJ8-Q&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0_MnXi1Ioii1E923wEkcEc",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5472359242583533276": {
+      "ts": "2026-12-10T12:13:02+00:00",
+      "title": "How to Create an Etsy Shop Banner in <b>Manus AI</b> - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D8x3yO3_xKnU&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2wrg4JeV9RSh02fWYrGmar",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15608059276356548378": {
+      "ts": "2026-12-10T12:10:30+00:00",
+      "title": "Stop Using <b>Manus AI</b> Until You See Devin AI! (2026) - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/Km9cPapo66Q&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw23Wmo-6NGvmq6eJJ32Eujj",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1819399723988208009": {
+      "ts": "2026-12-10T09:13:21+00:00",
+      "title": "<b>Manus AI</b> Is INSANE! The AI Agent That Can Do Almost Everything? - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DtXeH20FPRRY&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0O39P2-3darUfjLqjrttZF",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8870056545115887563": {
+      "ts": "2026-12-10T09:01:43+00:00",
+      "title": "100000 Free Manus Credits (72 Hour Expiry, Worth US$500) Manus Drop a ... - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DgugyTlGAAN/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2LBFL6Sg9DReTfskrL1X4H",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:17489925615551572418": {
+      "ts": "2026-12-10T08:46:34+00:00",
+      "title": "I Let <b>Manus AI</b> Build an Entire Town in Unreal Engine 5 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DK2PfkxMAAFU&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0NZf6QOt2Hpa2Ed7NdKlmP",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2461337868312655608": {
+      "ts": "2026-12-10T07:37:33+00:00",
+      "title": "From Rough Idea to Live Prototype with <b>Manus AI</b> (Free Build Lab, 90 Min) - Luma",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://luma.com/74d4zi8x&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1mA7Eb2QneiTnMmIpkQLvC",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1580056988987648577": {
+      "ts": "2026-12-10T05:32:37+00:00",
+      "title": "Free ai thath is as good as claude : r/ClaudeDesign - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/ClaudeDesign/comments/1yha2y3/free_ai_thath_is_as_good_as_claude/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3KLRii4TShfepN_RnpLrs2",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14540897014178338729": {
+      "ts": "2026-12-09T18:40:12+00:00",
+      "title": "How to Get <b>Manus AI</b> Credits for Free (No Clickbait) - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DGTRV7ZnQfnc&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1rG4k3-n3_CEr0tIB3texD",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12100706024376340668": {
+      "ts": "2026-12-09T18:33:21+00:00",
+      "title": "AI Agents Hub",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.aiagentshub.site/2026/12/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1Yw8ACd7yRFLMiZwHJ8uUO",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
