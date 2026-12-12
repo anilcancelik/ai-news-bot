@@ -1,80 +1,10 @@
 {
   "seen": {
-    "https://openai.com/business/customer-stories/holidays-extras-codex": {
-      "ts": "2026-11-12T09:30:00+00:00",
-      "title": "Holiday Extras is rethinking what it can build with Codex",
-      "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:8475077641180397109": {
-      "ts": "2026-11-12T08:47:17+00:00",
-      "title": "Manus Alternatives: Free, Open Source and File-Delivering - BetterClaw",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.betterclaw.io/blog/manus-alternatives&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw37cM3GqDcK-GCqj8KSYDFN",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://openai.com/index/amplitude": {
-      "ts": "2026-11-12T20:00:00+00:00",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "link": "https://openai.com/index/amplitude",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://deepmind.google/blog/introducing-gemini-4-hydrogen/": {
-      "ts": "2026-11-12T18:00:50+00:00",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "source": "Google DeepMind News",
-      "big": true
-    },
-    "tag:google.com,2013:googlealerts/feed:3013749658094139463": {
-      "ts": "2026-11-12T19:07:37+00:00",
-      "title": "<b>Manus AI</b> Explained! How to Create Videos &amp; Projects, Credits, Rewards Referral Benefits",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DU8iABt6xqAg&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3ckszv5CpGRsj2GhjSI5fk",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:11983831245353178515": {
-      "ts": "2026-11-12T14:14:01+00:00",
-      "title": "Alan Chan - GTM @ Manus + Cue AI Agents | Growth - SuperMe",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.superme.ai/alan-chan&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1fPdU7kNWw51qMGNbLWKMJ",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "cba210cd30198f8f": {
       "ts": "2026-11-13T00:24:37+00:00",
       "title": "2.1.323",
       "link": "https://code.claude.com/docs/en/changelog#2-1-323",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/amplitude": {
-      "ts": "2026-11-12T20:00:00+00:00",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "link": "https://openai.com/business/customer-stories/amplitude",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/gondola": {
-      "ts": "2026-11-12T12:00:00+00:00",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "link": "https://openai.com/business/customer-stories/gondola",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:10617163193839772004": {
-      "ts": "2026-11-12T22:59:14+00:00",
-      "title": "AI Build Day with @thevibefounder - Northeastern University Events",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://calendar.northeastern.edu/event/ai-build-day-with-thevibefounder%3Futm_campaign%3Dwidget%26utm_medium%3Dwidget%26utm_source%3DNortheastern%2BUniversity&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw20rqsUzeNYYwGr4QGAWgpg",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13470952075727778391": {
-      "ts": "2026-11-12T15:31:56+00:00",
-      "title": "How to create an animated video of &quot;The Astronaut's Missing Moon Rock&quot; using Manus.im",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/groups/274355916032691/posts/4281882118613364/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1U3asJhCoQgaK_C_dLC5KL",
-      "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
     "https://openai.com/index/introducing-chatgpt-wallet": {
@@ -144,20 +74,6 @@
       "ts": "2026-11-13T08:50:09+00:00",
       "title": "Privacy &amp; Compliance Counsel at <b>Manus AI</b> | Vaquill Legal Jobs",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.vaquill.com/cn/jobs/manus-ai-180106bb6dde&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0J4dV4ytqdN_2Lo3UwBoDV",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:6185746966160890920": {
-      "ts": "2026-11-12T20:40:16+00:00",
-      "title": "Senior Office Operations Manager with 5 - 7 Years of Experience at <b>manus ai</b> in Singapore",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.foundit.sg/job/senior-office-operations-manager-manus-ai-singapore-69796870&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1Pk9nuutN02eZ6N6WeSG3Q",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15441268800407140536": {
-      "ts": "2026-11-12T16:28:05+00:00",
-      "title": "Web Summit Lisbon: Key Highlights, Biggest Announcements And Takeaways From ... - Outlook Luxe",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://luxe.outlookindia.com/amp/story/tech-auto/tech/web-summit-lisbon-key-highlights-biggest-announcements-and-takeaways-from-the-global-tech-conference&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3jO5JIGKDGqlXhLssJfyEe",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -5758,6 +5674,104 @@
       "ts": "2026-12-11T09:30:59+00:00",
       "title": "AI tools: pricing, data handling and fit - LIFT AI",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://lift-ai.jp/en/tools/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3Y7wme7CKXCs4jo8DPHZXN",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "https://claude.com/blog/claude-tag-guide-for-startups": {
+      "ts": "2026-11-13T00:00:00+00:00",
+      "title": "The Claude Tag guide for startups",
+      "link": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:6166351832536831767": {
+      "ts": "2026-12-12T17:19:42+00:00",
+      "title": "<b>Manus AI</b>: a slide deck from one prompt - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/y1IqU1l87bc&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2bcVGWHoqTvcPl44ueBcmc",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9672487739139545071": {
+      "ts": "2026-12-12T16:43:39+00:00",
+      "title": "<b>Manus AI</b> - DocsPrompts",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://pcdocstl.com/company/manus&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw00iNs-ixypvKoJa3XStrLo",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10417321753913868316": {
+      "ts": "2026-12-12T14:59:03+00:00",
+      "title": "Approveit &amp; Manus | AI-Powered Approvals - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DgkHsk_fuPVo&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1nbZQ0pyTW6elYBPg2wm5B",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12317272221451623479": {
+      "ts": "2026-12-12T12:53:39+00:00",
+      "title": "How to Use <b>Manus AI</b> for Free in 2026 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DuueE-AArzEw&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3qIslpKhSskBznehUQwSau",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8439765381430376422": {
+      "ts": "2026-12-12T11:07:02+00:00",
+      "title": "Manus Release - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-release/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3xLHAu8t9bQZD8OpAKRE6l",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10539949896054334369": {
+      "ts": "2026-12-12T10:37:12+00:00",
+      "title": "진짜 요즘엔 다 이럼?#PR #manuspartner #didyouknow #ManusVideoEditor#pyf @M@<b>Manus-AI</b>",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/gS2CunEaM-Q&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1qbqlR7fFc85d1FZvks415",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16577897992305630429": {
+      "ts": "2026-12-12T10:12:15+00:00",
+      "title": "What Is Manus Meta - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/what-is-manus-meta/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2bYjEfAASWvixauL6v1YXD",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9907981351723873165": {
+      "ts": "2026-12-12T07:56:48+00:00",
+      "title": "AI Subscriptions in Singapore (Dec 2026): ChatGPT, Claude and Gemini Prices, and How to ... - Spill",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://spill.sg/guides/ai-subscriptions-singapore&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0zhmA_z6oUD3xeYPzDP5GX",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9270376036621670059": {
+      "ts": "2026-12-12T07:44:35+00:00",
+      "title": "Ammar Ahamed's Post - LinkedIn",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/ammarahamed_claude-duet-is-finally-available-for-our-activity-7536974579286749184-F9BN&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1BcMYN7e7YJx0V3-dkU6X5",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5889692735128196542": {
+      "ts": "2026-12-12T06:43:25+00:00",
+      "title": "24*7 AI Follow-Up with GMaps, <b>Manus AI</b>, Genspark &amp; ChatGPT - Online Courses",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.onlinecourses.ooo/coupon/247-ai-follow-up-with-gmaps-manus-ai-genspark-chatgpt/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw294FNgmK7ANfQveUHE2so3",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5234920555642912018": {
+      "ts": "2026-12-12T03:40:51+00:00",
+      "title": "अब AI खुद करेगा Video Editing! <b>Manus AI</b> से Professional Cinematic Video बनाएं #manusai #ai",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DpecoBiFGbLM&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2YUy_e6h_Z0qlsQxu8Z-RQ",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:6875382513954698007": {
+      "ts": "2026-12-12T02:19:01+00:00",
+      "title": "Comment “AI” and I'll send you my full list of AI tools The best AI tools for every task in ... - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/61590213132479/videos/comment-ai-and-ill-send-you-my-full-list-of-ai-tools-the-best-ai-tools-for-every/1968423353947597/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3YGeN7D5TD-_t-17CbE3lS",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:7361901820377959521": {
+      "ts": "2026-12-12T01:40:30+00:00",
+      "title": "<b>Manus AI</b> Motion Capture Masterclass - SkillTac",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.skilltac.com/course/manus-ai-motion-capture-masterclass/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw08VuEYJndP35SRHKWACx4J",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
