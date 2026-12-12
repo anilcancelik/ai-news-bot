@@ -1,44 +1,9 @@
 {
   "seen": {
-    "https://openai.com/index/gilbert-tobin-sam-nickless": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Gilbert + Tobin rethinks the business of law with AI",
-      "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:10558962058534041032": {
-      "ts": "2026-11-11T17:44:34+00:00",
-      "title": "The ONLY Manus 2.0 Tutorial You Need in 2027 - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DNvAOoOR_dMM&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2JYVxu0V3Q0K3FAjXqnUbI",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:10812374343678408694": {
-      "ts": "2026-11-11T17:09:15+00:00",
-      "title": "<b>Manus AI</b> Agent: AI automation for daily work - Mishal Brands",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://mishalbrands.com/ai-tools/manus-ai-agent&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2ONOdF8T5s8567Bp_OtKlZ",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://claude.com/blog/j-crew-style-advisor-with-claude": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "J. Crew brings its signature approach to styling to life with Claude",
-      "link": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-      "source": "Claude Blog",
-      "big": false
-    },
     "https://openai.com/business/customer-stories/holidays-extras-codex": {
       "ts": "2026-11-12T09:30:00+00:00",
       "title": "Holiday Extras is rethinking what it can build with Codex",
       "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/children-first-declaration": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Supporting research on AI and children’s safety",
-      "link": "https://openai.com/index/children-first-declaration",
       "source": "OpenAI News",
       "big": false
     },
@@ -48,55 +13,6 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.betterclaw.io/blog/manus-alternatives&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw37cM3GqDcK-GCqj8KSYDFN",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:17126129388147430789": {
-      "ts": "2026-11-12T07:53:16+00:00",
-      "title": "Manus costumer service : r/ManusOfficial - Reddit",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/ManusOfficial/comments/1xu6ovh/manus_costumer_service/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2NdfEG7ooUYifMl_uzuDQP",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:789757420003854000": {
-      "ts": "2026-11-12T05:13:26+00:00",
-      "title": "How to Buy <b>Manus Ai</b> Subscription (Quick &amp; Easy) - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DASGYZphzeNM&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1kxKGUKvSi_v90nQAMAIT0",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13910922147564443655": {
-      "ts": "2026-11-12T04:45:59+00:00",
-      "title": "Nan Yao - manusfellow #ai #aiagents #nyc #startups - LinkedIn",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/yaonanstarry_manusfellow-ai-aiagents-activity-7526484247084318720-nIQ0&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3go_hjYOfRla8DZ4p85T4E",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://claude.com/blog/self-hosted-claude-managed-agents": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Operate Claude Managed Agents inside your security perimeter",
-      "link": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-      "source": "Claude Blog",
-      "big": false
-    },
-    "https://claude.com/blog/claude-tag-guide-for-startups": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "The Claude Tag guide for startups",
-      "link": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-      "source": "Claude Blog",
-      "big": false
-    },
-    "https://claude.com/blog/claude-meetings": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Introducing Claude Meetings",
-      "link": "https://claude.com/resources/articles/claude-meetings",
-      "source": "Claude Blog",
-      "big": true
-    },
-    "https://claude.com/blog/claude-for-manufacturing": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Introducing Claude for Manufacturing",
-      "link": "https://claude.com/resources/articles/claude-for-manufacturing",
-      "source": "Claude Blog",
-      "big": true
     },
     "https://openai.com/index/amplitude": {
       "ts": "2026-11-12T20:00:00+00:00",
@@ -112,34 +28,6 @@
       "source": "Google DeepMind News",
       "big": true
     },
-    "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "How Agent Anomaly Detection scores on benchmarks we didn't write",
-      "link": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
-    "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver",
-      "link": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
-    "https://cohere.com/blog/cohere-welcomes-jaya-baloo-as-first-ciso": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Welcoming Jaya Baloo as Cohere's First CISO",
-      "link": "https://cohere.com/blog/cohere-welcomes-jaya-baloo-as-first-ciso",
-      "source": "The Cohere Blog",
-      "big": false
-    },
-    "https://windsurf.com/changelog#3.12.57#3.12.57": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Windsurf 3.12.57",
-      "link": "https://docs.devin.ai/desktop/changelog#v3-12-57",
-      "source": "Windsurf Changelog",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:3013749658094139463": {
       "ts": "2026-11-12T19:07:37+00:00",
       "title": "<b>Manus AI</b> Explained! How to Create Videos &amp; Projects, Credits, Rewards Referral Benefits",
@@ -154,32 +42,11 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:15597662704206526395": {
-      "ts": "2026-11-12T04:43:12+00:00",
-      "title": "Best Free AI Cofounder Tools (No Credit Card) 2026",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://bestaicofounders.com/best/free-ai-cofounders/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw20F3bpecHpxkDJf3BU6dj6",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:12759892412292634298": {
-      "ts": "2026-11-12T04:01:41+00:00",
-      "title": "AI cofounder pricing, compared",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://bestaicofounders.com/pricing/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw12Q98OTfDRcxX-42ANcpfe",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "cba210cd30198f8f": {
       "ts": "2026-11-13T00:24:37+00:00",
       "title": "2.1.323",
       "link": "https://code.claude.com/docs/en/changelog#2-1-323",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://claude.com/blog/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
-      "link": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
-      "source": "Claude Blog",
       "big": false
     },
     "https://openai.com/business/customer-stories/amplitude": {
@@ -194,13 +61,6 @@
       "title": "Gondola doubles revenue as its team builds more with Codex",
       "link": "https://openai.com/business/customer-stories/gondola",
       "source": "OpenAI News",
-      "big": false
-    },
-    "https://windsurf.com/changelog#3.12.59#3.12.59": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "Windsurf 3.12.59",
-      "link": "https://docs.devin.ai/desktop/changelog#v3-12-59",
-      "source": "Windsurf Changelog",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:10617163193839772004": {
@@ -881,13 +741,6 @@
       "link": "https://openai.com/index/introducing-openai-for-chile",
       "source": "OpenAI News",
       "big": true
-    },
-    "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence": {
-      "ts": "2026-11-12T00:00:00+00:00",
-      "title": "ChatGPT Ads increases its market presence in 44 countries",
-      "link": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "source": "OpenAI News",
-      "big": false
     },
     "https://cohere.com/blog/crunchbase-in-north": {
       "ts": "2026-11-17T00:00:00+00:00",
@@ -5774,7 +5627,140 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/wix/videos/your-business-in-claude/1496040646055076/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0qqCIQ93XnrA23XAOeKEZu",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
+    },
+    "289e2da24701cf15": {
+      "ts": "2026-12-12T00:09:59+00:00",
+      "title": "2.1.346",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-346",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "https://claude.com/blog/giving-defenders-the-advantage-in-the-ai-transition": {
+      "ts": "2026-12-11T00:00:00+00:00",
+      "title": "Giving defenders the advantage in the AI transition",
+      "link": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "ts": "2026-12-11T19:00:00+00:00",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "big": true
+    },
+    "https://openai.com/business/customer-stories/mozilla-firefox-security": {
+      "ts": "2026-12-11T00:00:00+00:00",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:3804652651741516848": {
+      "ts": "2026-12-12T04:29:01+00:00",
+      "title": "Agent Harness Engineer with 3 - 5 Years of Experience at <b>manus ai</b> in Singapore - foundit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.foundit.sg/job/agent-harness-engineer-manus-ai-singapore-70177626&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2IDE-98VzMhFACOongebyg",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15858252614525047242": {
+      "ts": "2026-12-11T23:48:46+00:00",
+      "title": "This is a GAME CHANGER... @Elementor #tech #ai #business - TikTok",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tiktok.com/%40theappbadger/video/7718156783516273942&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0uaZZX7ddeK7T3jKneswFy",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:7120029720669462744": {
+      "ts": "2026-12-11T19:32:24+00:00",
+      "title": "Tao Zhang's Post - LinkedIn",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/hidecloud_when-we-started-building-manus-none-of-the-activity-7536859789142892544-e2hX&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0SBFzCPuYbfc_iXzJaSZSp",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15309832536943834954": {
+      "ts": "2026-12-11T18:57:47+00:00",
+      "title": "Manus status today: is Manus down? | LiveFault",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://livefault.com/service/manus-ai&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1hrgp_bHaOYH3mFdp-oJsL",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:6817146605299890439": {
+      "ts": "2026-12-11T18:23:36+00:00",
+      "title": "RELOX AI on X: &quot;Manus now lets you choose where Research looks and how it writes, with ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/Relox_AI/status/2131391412969390099&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2HjWUJGkVVvxCq1SWNEbUh",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:17863123830366764092": {
+      "ts": "2026-12-11T17:06:09+00:00",
+      "title": "Download Cue: Your Personal AI Agent 26.19.2 APK for Android - APKPure Lite",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://apkpure.net/cue-your-personal-ai-agent/ai.manus.agents/download/26.19.2&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0Rg8L0RsjyKiygMP5dnVnk",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:3809979586773983759": {
+      "ts": "2026-12-11T16:52:44+00:00",
+      "title": "One video can become a Reel, a LinkedIn post, and a carousel. On December 16 at 10 AM ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/Dg0Jy-qElVp/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0tXcNOQ7cVHTmp57BBnZjY",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14597681595585793228": {
+      "ts": "2026-12-11T16:12:22+00:00",
+      "title": "Why We Built Manus 2.0 | A Live Demo with CPO Tao Zhang - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DCfsjad-UejU&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1XRs_Nt3NzHjH_l2bPTAQj",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16200792984370013386": {
+      "ts": "2026-12-11T15:52:08+00:00",
+      "title": "From One Idea to Multi-Platform Content with Manus · Zoom - Luma",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://luma.com/manus-flsl&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2TDsoSiC_Niqxz_dEDXwmJ",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13023167215852332394": {
+      "ts": "2026-12-11T13:53:22+00:00",
+      "title": "Milo &amp; Kiki — Original Series | Made with <b>Manus AI</b> #Rabbit #CuteAnimals ... - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/8IpAC3dmbqY&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw23tsq16sEs9dbtVHTzo0HW",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13899410596933581093": {
+      "ts": "2026-12-11T13:41:52+00:00",
+      "title": "#광고 바라는 거 많이 없어요… 이번 학기 학점 4.5만 주세요 제발 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DZxP-SwOAn8Q&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw05IWlgE8olssmwP8Y7Fv7z",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16665672508567443638": {
+      "ts": "2026-12-11T13:34:39+00:00",
+      "title": "10+ Call Centre Agent Walk Jobs in Interview For 20 Years Old Qingdao - Jobstore",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jobstore.com/cn/jobs/q-call-centre-agent-walk-in-interview-for-20-years-old-l-qingdao-jobs.html&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2aWefQJzK_zQ0rekMyKrmr",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9702444255398779288": {
+      "ts": "2026-12-11T12:54:30+00:00",
+      "title": "Product Designer at <b>Manus AI</b> - LinkedIn Singapore",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://sg.linkedin.com/jobs/view/product-designer-at-manus-ai-4494603527%3Fposition%3D23%26pageNum%3D0%26refId%3D2qkqXp9evGOBmINCg4ZhUw%253D%253D%26trackingId%3DBOsX9%252BZJ4%252BEjd8nmrg0L5w%253D%253D&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0ZpIDMk7dEm1UgjG3-e5TV",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12611602549710590382": {
+      "ts": "2026-12-11T10:45:03+00:00",
+      "title": "Manus Training Manual (2026) 템플릿 제작자 SOPs | Notion (노션) 마켓플레이스",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.notion.com/ko/templates/manus-training-manual-2026&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0z0yEJ7eE391YiYC7dD0ly",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15362593032588060164": {
+      "ts": "2026-12-11T09:30:59+00:00",
+      "title": "AI tools: pricing, data handling and fit - LIFT AI",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://lift-ai.jp/en/tools/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3Y7wme7CKXCs4jo8DPHZXN",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
     }
   },
-  "last_digest_date": "2026-12-11"
+  "last_digest_date": "2026-12-12"
 }
