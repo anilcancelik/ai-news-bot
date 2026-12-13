@@ -1,12 +1,5 @@
 {
   "seen": {
-    "cba210cd30198f8f": {
-      "ts": "2026-11-13T00:24:37+00:00",
-      "title": "2.1.323",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-323",
-      "source": "Claude Code changelog",
-      "big": false
-    },
     "https://openai.com/index/introducing-chatgpt-wallet": {
       "ts": "2026-11-13T15:00:00+00:00",
       "title": "Introducing ChatGPT Wallet",
@@ -14,25 +7,11 @@
       "source": "OpenAI News",
       "big": true
     },
-    "https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic": {
-      "ts": "2026-11-13T00:00:00+00:00",
-      "title": "Cohere Expands Its Sovereign AI Platform with AISLE and cubic",
-      "link": "https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic",
-      "source": "The Cohere Blog",
-      "big": false
-    },
     "0b83108e524d82ee": {
       "ts": "2026-11-13T21:02:14+00:00",
       "title": "2.1.325",
       "link": "https://code.claude.com/docs/en/changelog#2-1-325",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://claude.com/blog/building-always-on-agents": {
-      "ts": "2026-11-13T00:00:00+00:00",
-      "title": "Building always-on agents",
-      "link": "https://claude.com/resources/articles/building-always-on-agents",
-      "source": "Claude Blog",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:10010511556057429904": {
@@ -63,27 +42,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:16824809162921489086": {
-      "ts": "2026-11-13T11:04:40+00:00",
-      "title": "Neil Shen Profile: Career, Company &amp; AI Role - AsiaAI.FYI",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://asiaai.fyi/people/neil-shen/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw00g2suikBDOR7quDJqX_Jh",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:2723827602154916292": {
-      "ts": "2026-11-13T08:50:09+00:00",
-      "title": "Privacy &amp; Compliance Counsel at <b>Manus AI</b> | Vaquill Legal Jobs",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.vaquill.com/cn/jobs/manus-ai-180106bb6dde&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0J4dV4ytqdN_2Lo3UwBoDV",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/shield": {
-      "ts": "2026-11-13T08:00:00+00:00",
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "link": "https://openai.com/business/customer-stories/shield",
-      "source": "OpenAI News",
-      "big": false
-    },
     "https://cursor.com/blog/security-incident-update": {
       "ts": "2026-11-13T12:00:00+00:00",
       "title": "An update on our recent security incident",
@@ -102,20 +60,6 @@
       "ts": "2026-11-13T15:39:28+00:00",
       "title": "You don't need a multi-agent framework to use AI for work. Just open monday.com and ask Sidekick.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/mondaydotcom/videos/ai-for-work-no-setup-needed/4424813374440311/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3_JOwHdtg1y1CbEkzYSv1V",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:1396120460914962885": {
-      "ts": "2026-11-13T09:33:14+00:00",
-      "title": "How to do manual prompt research using ChatGPT - Facebook",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/groups/runlocalai/posts/1542403527687356/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2puKlqKLjCny1I_W_G-RD8",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15884505017894445712": {
-      "ts": "2026-11-13T08:37:10+00:00",
-      "title": "#BREAKING: Billionaire Jensen Huang has officially resigned from Nvidi... | TikTok",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tiktok.com/%40turi.baba5/video/7707446556839955733&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0i1qcNDBbcv_d2Y9QqRSag",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -1936,13 +1880,6 @@
       "ts": "2026-11-23T00:00:00+00:00",
       "title": "The enterprise guide to securing coding agents",
       "link": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-      "source": "Claude Blog",
-      "big": false
-    },
-    "https://www.anthropic.com/research/building-strong-safety-evaluations": {
-      "ts": "2026-11-13T00:00:00+00:00",
-      "title": "Building strong safety evaluations",
-      "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "source": "Claude Blog",
       "big": false
     },
@@ -5677,13 +5614,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "https://claude.com/blog/claude-tag-guide-for-startups": {
-      "ts": "2026-11-13T00:00:00+00:00",
-      "title": "The Claude Tag guide for startups",
-      "link": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-      "source": "Claude Blog",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:6166351832536831767": {
       "ts": "2026-12-12T17:19:42+00:00",
       "title": "<b>Manus AI</b>: a slide deck from one prompt - YouTube",
@@ -5774,7 +5704,35 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.skilltac.com/course/manus-ai-motion-capture-masterclass/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw08VuEYJndP35SRHKWACx4J",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:227630899953834979": {
+      "ts": "2026-12-12T22:56:26+00:00",
+      "title": "<b>Manus Ai</b> Tech - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-ai-tech/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw05tuNeyG_1tULPXbc2zzw_",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15478489799889248811": {
+      "ts": "2026-12-12T16:52:40+00:00",
+      "title": "<b>Manus AI</b> Latest Version Free Download 2025 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLDJvqC_lPOaw&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw11NZPlY5TFjuyVZR9H1Vi1",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:4265971750766218753": {
+      "ts": "2026-12-12T09:41:49+00:00",
+      "title": "광고 바라는 거 많이 없어요... 이번 학기 학 점 4.5만 주세요 제발#<b>manus #ai</b> #대학생 #기말 ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DycY75vghF5M&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0FxCvn_pK8vuRT5rG6iJbj",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:17535984918451936431": {
+      "ts": "2026-12-12T07:25:36+00:00",
+      "title": "Best Productivity &amp; Agents AI Tools - HuntAITools",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://huntaitools.online/category/productivity-agents/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1kSn-4llhPn_2AXxr-Ne-g",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
     }
   },
-  "last_digest_date": "2026-12-12"
+  "last_digest_date": "2026-12-13"
 }
