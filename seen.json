@@ -1,80 +1,10 @@
 {
   "seen": {
-    "https://openai.com/index/lvmh-media-division-partnership": {
-      "ts": "2026-11-16T09:00:00+00:00",
-      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-      "link": "https://openai.com/index/lvmh-media-division-partnership",
-      "source": "OpenAI News",
-      "big": true
-    },
-    "tag:google.com,2013:googlealerts/feed:10392454325163763210": {
-      "ts": "2026-11-16T14:03:02+00:00",
-      "title": "Build a Fully Completed Game with <b>Manus AI</b> in Minutes | Joe Builds - Facebook",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/61594996880187/videos/comment-game-for-the-full-process-gamedev-vibecodingmanusgamedev-manuspartner-ad/1139437501797441/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3JUustCAaS9YzP55z1nZBY",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:14803285388794012932": {
-      "ts": "2026-11-16T11:41:24+00:00",
-      "title": "<b>Manus AI</b> has apparently scrapped all job titles. And I can definitely see the appeal ... - LinkedIn",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/luke-eyeful_manus-ai-has-apparently-scrapped-all-job-activity-7528038017605779458-dQ0i&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0vNqWdqW2QRXSfjh43Jgkg",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:3429495173574275429": {
-      "ts": "2026-11-16T11:29:25+00:00",
-      "title": "Nine dancing robots, flying cars and AI agents promising to change the world. At Lisbon's ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DfzP2w3l19C/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw32N7_BTzW_d2BIMDyChzqJ",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:9600488691136450518": {
-      "ts": "2026-11-16T10:45:46+00:00",
-      "title": "Amazing Hackathon and Networking opportunity in Bangalore : r/MSRITians - Reddit",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/MSRITians/comments/1xxf4op/amazing_hackathon_and_networking_opportunity_in/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3HGGhppao0J3DDZsSGbD7Y",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:8528822905308230268": {
-      "ts": "2026-11-16T10:43:17+00:00",
-      "title": "Muhammad A - Gameflip",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://gameflip.com/profile/us-east-1:22adb70f-44f6-4ad9-8b9d-c5e3953ce2bc/muhammad-a&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3Req7kKU2L2Fn-r5XLp2r6",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "ce82b16807d6b880": {
       "ts": "2026-11-16T22:18:49+00:00",
       "title": "2.1.326",
       "link": "https://code.claude.com/docs/en/changelog#2-1-326",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
-      "ts": "2026-11-16T17:00:00+00:00",
-      "title": "Broadening access to AI for scientists",
-      "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/strengthening-online-child-safety": {
-      "ts": "2026-11-16T17:00:00+00:00",
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "link": "https://openai.com/index/strengthening-online-child-safety",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/science-at-the-frontier": {
-      "ts": "2026-11-16T12:00:00+00:00",
-      "title": "Science at the Frontier: How scientists use ChatGPT",
-      "link": "https://openai.com/index/science-at-the-frontier",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/our-first-phase-of-embedded-assessments": {
-      "ts": "2026-11-16T08:00:00+00:00",
-      "title": "Our first phase of embedded assessments",
-      "link": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "source": "OpenAI News",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:13161986961407704078": {
@@ -84,66 +14,10 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:6561098356170433498": {
-      "ts": "2026-11-16T18:09:14+00:00",
-      "title": "Anthropic researcher Tao Lin forecasts that AI could match or beat the world's top human ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/61557410417163/posts/anthropic-researcher-tao-lin-forecasts-that-ai-could-match-or-beat-the-worlds-to/122301725768247013/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3--4o2UmgIibNYVSjCLkNo",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:16926625735013153435": {
-      "ts": "2026-11-16T16:19:51+00:00",
-      "title": "38% of UK media agencies prioritise Claude as ChatGPT loses ground",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.performancemarketingworld.com/article/1975214/38-uk-media-agencies-prioritise-claude-chatgpt-loses-ground&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2w2SFtk1I4DHmoaltSa-3T",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:12269435279121787882": {
-      "ts": "2026-11-16T15:27:59+00:00",
-      "title": "Dayhana Correa Sánchez's Post - LinkedIn",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/dayhana-correa-sanchez_how-does-the-future-of-work-look-like-when-activity-7528075920730075136-NA4k&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1lVl0FGrQJ2PxLNBfzMOb3",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13331623109264396121": {
-      "ts": "2026-11-16T14:23:49+00:00",
-      "title": "Australia's Legacy Stocktake Needs to Count What AI Agents Can Reach",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://securityboulevard.com/2026/11/australias-legacy-stocktake-needs-to-count-what-ai-agents-can-reach/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2oTObojtcOlznGCjCTsGI0",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5409756755890386753": {
-      "ts": "2026-11-16T08:39:30+00:00",
-      "title": "Make money with AI Agents: 196 Real Use Cases and Guides - Bot Pages",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://botpages.co/outcomes/make-money&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3WHtRezhfitPi8m9ZLDFGK",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15488764648403466788": {
-      "ts": "2026-11-16T08:09:12+00:00",
-      "title": "Manus Fellow Event | Build with <b>Manus AI</b> @ Quad Bangalore - Luma",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://luma.com/0d2dgzm6&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0uaGgfObYuOuBe88J1yyJS",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:4084073630688039768": {
-      "ts": "2026-11-16T07:15:44+00:00",
-      "title": "AI Agents for Agents and automations: 78 Real Use Cases and Guides - Bot Pages",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://botpages.co/jobs/automations&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw17f9TL2g7W0iNu4kXxIAx7",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": {
       "ts": "2026-11-17T00:00:00+00:00",
       "title": "Strengthening NATO and allied cyber defenses with AI",
       "link": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/revolut": {
-      "ts": "2026-11-16T09:30:00+00:00",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "link": "https://openai.com/business/customer-stories/revolut",
       "source": "OpenAI News",
       "big": false
     },
@@ -172,13 +46,6 @@
       "ts": "2026-11-16T22:07:13+00:00",
       "title": "Bring back free chat mode : r/ManusOfficial - Reddit",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/ManusOfficial/comments/1xy1f01/bring_back_free_chat_mode/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0PYQhtiUkYabTGnb1XMYfM",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5730094718564511230": {
-      "ts": "2026-11-16T14:31:49+00:00",
-      "title": "Ace Gaddi's Post - LinkedIn",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/acegotchu_my-worst-linkedin-post-got-me-into-a-4b-activity-7528079502091046912-oA6J&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2FSesonKnmUzGX4HXqY9CB",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -214,13 +81,6 @@
       "ts": "2026-11-16T18:44:23+00:00",
       "title": "<b>Manus AI</b> Pro Price in Pakistan | DigitalToolsPak",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://digitaltoolspak.com/products/manus-ai-pro&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0EUaBe62BoBDHGz6xqGnGO",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:1602408000061760276": {
-      "ts": "2026-11-16T16:59:12+00:00",
-      "title": "AI Agents for Sales, marketing and support: 63 Real Use Cases and Guides - Bot Pages",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://botpages.co/jobs/sales-marketing&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2aWz060aLtwzUX1tZw0qQt",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -5968,6 +5828,118 @@
       "ts": "2026-12-14T19:16:08+00:00",
       "title": "<b>Manus AI</b> Latest Version Free Download 2027 - YouTube",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/playlist%3Flist%3DPLQ_JiN43T7-E&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw20uMBIcEGWAjTxXc8aV2kh",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "https://www.anthropic.com/news/model-hardware-standard-arm": {
+      "ts": "2026-12-16T00:00:00+00:00",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic News",
+      "big": false
+    },
+    "https://claude.com/blog/how-the-claude-code-team-uses-artifacts": {
+      "ts": "2026-12-16T00:00:00+00:00",
+      "title": "How the Claude Code team uses Artifacts",
+      "link": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://claude.com/blog/connect-plugins-with-claude-account": {
+      "ts": "2026-12-16T00:00:00+00:00",
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "link": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://claude.com/blog/claude-for-microsoft-365-enterprise": {
+      "ts": "2026-12-16T00:00:00+00:00",
+      "title": "Advancing Claude for Microsoft 365",
+      "link": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+      "ts": "2026-12-16T00:00:00+00:00",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+      "ts": "2026-12-16T00:00:00+00:00",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
+      "ts": "2026-12-16T16:00:35+00:00",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind News",
+      "big": false
+    },
+    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/": {
+      "ts": "2026-12-16T00:00:00+00:00",
+      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "link": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+      "source": "Google Developers Blog - AI",
+      "big": true
+    },
+    "https://cohere.com/blog/parse-5-1": {
+      "ts": "2026-12-16T00:00:00+00:00",
+      "title": "Parse 5.1 — faster, smarter enterprise parsing in 80 languages.",
+      "link": "https://cohere.com/blog/parse-5-1",
+      "source": "The Cohere Blog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16147085813566092560": {
+      "ts": "2026-12-16T11:01:35+00:00",
+      "title": "<b>Manus AI</b>: The Ultimate AI That Does Everything! - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DCziPJo-cUnY&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3ykXkchaZLi6snfQwHemAW",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12749495674218686919": {
+      "ts": "2026-12-16T08:42:17+00:00",
+      "title": "OctaStrand Alternatives: Top 12 AI Chatbots | AlternativeTo",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://alternativeto.net/software/octastrand/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1QQw9UuwveNzAay3nnLIFc",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:3632163138800960136": {
+      "ts": "2026-12-16T07:23:05+00:00",
+      "title": "10 Best OpenAI Skydive Alternatives in 2027 (Free &amp; Paid)",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://parthskills.com/blog/openai-skydive-alternatives/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw13-sDBO5E7xZ-1Z9Z7Ug9I",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:6635351360118261502": {
+      "ts": "2026-12-16T06:02:23+00:00",
+      "title": "$2 Billion Meta Victory: Buys <b>Manus AI</b> - Daily AI Life - Acast",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://shows.acast.com/daily-ai-life/episodes/6b21587a69e72c235a19a2cf&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3lgUfRsjCm9nTxqheg3YMV",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:6560533141199252548": {
+      "ts": "2026-12-16T03:49:30+00:00",
+      "title": "Manus Agent Telegram Bot Setup Explained - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/fb-answers/manus-agent-telegram-bot-setup-explained/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0HE9gkGiOdRkT5KKL1UK04",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:4818781236904474915": {
+      "ts": "2026-12-15T23:50:30+00:00",
+      "title": "What Does <b>Manus AI</b> Do - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/fb-answers/what-does-manus-ai-do/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3b2AVtO12wZxgnz4kVEA_u",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13682074624330689800": {
+      "ts": "2026-12-15T20:53:43+00:00",
+      "title": "YouTube Channel Stats, Videos and Talent | YT Jobs",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://ytjobs.co/youtube-channel/541793&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2SYDyDDi_TYpDPFND-yV0q",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
