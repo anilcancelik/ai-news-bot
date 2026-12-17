@@ -7,20 +7,6 @@
       "source": "Claude Code changelog",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:18214831257866299391": {
-      "ts": "2026-11-17T22:28:53+00:00",
-      "title": "Trending on GitHub right now: XTwiNSaraX/ai--<b>manus. AI</b> Manus is a general-purpose AI Agent ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/5ZyT-Ptgx9Q&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0lBavURnwwSgLzie-x1aHf",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15267717058306526833": {
-      "ts": "2026-11-17T20:20:42+00:00",
-      "title": "Godot Foundation welcomes Manus as Platinum Sponsor",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://godotengine.org/article/partners_manus_sponsorship_2026_announcement/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2ibAaWxkFnbmkGY8gELjrs",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:5570325050928257870": {
       "ts": "2026-11-18T07:51:40+00:00",
       "title": "<b>Manus AI</b> becomes a Platinum Sponsor of the Godot Foundation : r/aigamedev - Reddit",
@@ -67,13 +53,6 @@
       "ts": "2026-11-18T02:49:46+00:00",
       "title": "Manus Joins the Godot Foundation as a Platinum Sponsor",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://manus.im/es/blog/manus-joins-godot-foundation&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0zSZvVxYPWOmxBK3o7u-zu",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13495458426256592908": {
-      "ts": "2026-11-17T21:30:16+00:00",
-      "title": "Godot Foundation welcomes Manus as Platinum Sponsor - GameDev.net",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://gamedev.net/news/7185-godot-foundation-welcomes-manus-as-platinum-sponsor/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1mRY2f6d3PGgnFZfORAzTv",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -6026,6 +6005,83 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/ai-tools-for-report-generation/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3Elhwo-mwuLBEO2U1Ob-yk",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
+    },
+    "https://claude.com/blog/offer-zero-data-retention-with-enterprise-frontier-safeguards": {
+      "ts": "2026-12-17T00:00:00+00:00",
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "link": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://claude.com/blog/how-teams-evaluate-new-models": {
+      "ts": "2026-12-17T00:00:00+00:00",
+      "title": "How to evaluate new models: four best practices from six teams",
+      "link": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "source": "Claude Blog",
+      "big": true
+    },
+    "https://claude.com/blog/how-t-mobile-uses-claude": {
+      "ts": "2026-12-17T00:00:00+00:00",
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "link": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/": {
+      "ts": "2026-12-17T00:00:00+00:00",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "source": "Google Developers Blog - AI",
+      "big": false
+    },
+    "https://mistral.ai/news/mistral-5/": {
+      "ts": "2026-12-17T12:00:06+00:00",
+      "title": "Mistral 5. Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5",
+      "source": "Mistral AI News",
+      "big": false
+    },
+    "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique": {
+      "ts": "2026-12-17T00:00:00+00:00",
+      "title": "How AI amplifies what makes us unique",
+      "link": "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique",
+      "source": "The Cohere Blog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13586261591613025516": {
+      "ts": "2026-12-17T22:05:07+00:00",
+      "title": "ChatGPT Plus, Claude Pro or Manus Pro, which is best for an Economics Researcher?",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/AI_India/comments/1yneq31/chatgpt_plus_claude_pro_or_manus_pro_which_is/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0O66Ws9ShJdYNj_5tqwDAP",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16641589052860613257": {
+      "ts": "2026-12-17T18:41:38+00:00",
+      "title": "BetterClaw vs Manus (2026): Credits, BYOK and Always-On Agents",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.betterclaw.io/compare/manus&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0PFZDab72kksOAEdmKV8Yu",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15022296067676353418": {
+      "ts": "2026-12-17T18:33:21+00:00",
+      "title": "10 websites worth trying right now Hand off whole tasks to Manus, turn text or a photo into ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/61593863048127/videos/10-websites-worth-trying-right-now-hand-off-whole-tasks-to-manus-turn-text-or-a/1612850180867278/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3pVvpx3KcEcOlmz7MDqxvB",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11303672504358027147": {
+      "ts": "2026-12-17T15:35:14+00:00",
+      "title": "Stop arguing with a chat box over one bad AI video shot. Meet Manus Creative Studio: your ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DhDY6wMRisA/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1PABVITqFMa2-XX1F3xuD4",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16750286515699873863": {
+      "ts": "2026-12-17T11:36:43+00:00",
+      "title": "Introducing Manus video generation - Launch Scene",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://launchscene.app/v/manus-ai-introducing-manus-video-generation&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2yIB_72jhhQvf3So5aa3TM",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": true
     }
   },
   "last_digest_date": "2026-12-17"
