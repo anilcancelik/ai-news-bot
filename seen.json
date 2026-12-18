@@ -1,12 +1,5 @@
 {
   "seen": {
-    "34a836e017b1fedc": {
-      "ts": "2026-11-17T23:22:59+00:00",
-      "title": "2.1.327",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-327",
-      "source": "Claude Code changelog",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:5570325050928257870": {
       "ts": "2026-11-18T07:51:40+00:00",
       "title": "<b>Manus AI</b> becomes a Platinum Sponsor of the Godot Foundation : r/aigamedev - Reddit",
@@ -54,20 +47,6 @@
       "title": "Manus Joins the Godot Foundation as a Platinum Sponsor",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://manus.im/es/blog/manus-joins-godot-foundation&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0zSZvVxYPWOmxBK3o7u-zu",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
-      "ts": "2026-11-18T00:00:00+00:00",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/advancing-chip-design-with-our-models": {
-      "ts": "2026-11-18T00:00:00+00:00",
-      "title": "Advancing chip design with OpenAI models",
-      "link": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "source": "OpenAI News",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:13116981496764171530": {
@@ -145,27 +124,6 @@
       "title": "<b>Manus ai</b> Studios♥️ - YouTube",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/u7DmmpxUFsQ&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2mOu8aq26mtbfzQb4M-ahm",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15137473278036659503": {
-      "ts": "2026-11-18T00:29:18+00:00",
-      "title": "Best AI Agents &amp; Platforms 2026 | AIsland Directory",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://theaisland.com/category/ai-agents&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3YNH5PEMDrKrcOhcBE_wTD",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:11754203446616317947": {
-      "ts": "2026-11-17T23:41:46+00:00",
-      "title": "Instinct: Features, Pricing &amp; Use-Case Fit | The Workflow Finder",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theworkflowfinder.com/tools/instinct&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1ddMxwv1kt4uANpfeXczpQ",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
-      "ts": "2026-11-18T00:00:00+00:00",
-      "title": "Anthropic prices initial public offering",
-      "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "source": "Anthropic News",
       "big": false
     },
     "https://openai.com/index/the-silent-consensus": {
@@ -278,13 +236,6 @@
       "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
       "link": "https://openai.com/business/customer-stories/sumitomo-life",
       "source": "OpenAI News",
-      "big": false
-    },
-    "https://windsurf.com/changelog#3.14.30825#3.14.30825": {
-      "ts": "2026-11-18T00:00:00+00:00",
-      "title": "Windsurf 3.14.30825",
-      "link": "https://docs.devin.ai/desktop/changelog#v3-14-30825",
-      "source": "Windsurf Changelog",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:2248513981355576991": {
@@ -6082,6 +6033,34 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://launchscene.app/v/manus-ai-introducing-manus-video-generation&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2yIB_72jhhQvf3So5aa3TM",
       "source": "Google Alert - \"Manus AI\"",
       "big": true
+    },
+    "69054aac70389755": {
+      "ts": "2026-12-18T00:09:58+00:00",
+      "title": "2.1.352",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-352",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14448814148436487786": {
+      "ts": "2026-12-17T22:36:30+00:00",
+      "title": "https://manus.im/invitation/NFJONRRJSWGJ?utm_source=invitation&amp;utm_medium ... - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/groups/1073126727485389/posts/1743316510466404/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw311SlA8k1ur_8w3qeGxcIa",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:3488846363173389366": {
+      "ts": "2026-12-17T21:01:15+00:00",
+      "title": "<b>Manus AI</b>: The Butterfly Effect Technology (A) | Faculty &amp; Research",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.hbs.edu/faculty/publications/68378&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1MpRqB5sbG0PFO6UKKGcOk",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:7929772599426041032": {
+      "ts": "2026-12-17T16:47:55+00:00",
+      "title": "<b>Manus AI</b>: Video, Slides &amp; Apps 26.20.14 APK Download by BUTTERFLY EFFECT PTE ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.apkmirror.com/apk/butterfly-effect-pte-ltd/manus-ai/manus-ai-video-slides-apps-26-20-14-release/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3PrCWUnV7YOUcvWPo35hb4",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
     }
   },
   "last_digest_date": "2026-12-17"
