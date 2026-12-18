@@ -1,31 +1,10 @@
 {
   "seen": {
-    "https://deepmind.google/blog/introducing-gemini-4-neon/": {
-      "ts": "2026-11-18T21:35:43+00:00",
-      "title": "Introducing Gemini 4 Neon",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "source": "Google DeepMind News",
-      "big": true
-    },
-    "tag:google.com,2013:googlealerts/feed:17670573171789646692": {
-      "ts": "2026-11-18T19:34:14+00:00",
-      "title": "Godot's New Sponsor - <b>Manus AI</b> - GameFromScratch.com",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://gamefromscratch.com/godots-new-sponsor-manus-ai/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0qetGx5Y8p3C2WDUzzCV0Z",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "453fb6a2269cefe6": {
       "ts": "2026-11-19T01:20:10+00:00",
       "title": "2.1.328",
       "link": "https://code.claude.com/docs/en/changelog#2-1-328",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:2248513981355576991": {
-      "ts": "2026-11-18T22:43:22+00:00",
-      "title": "One prompt, and Manus edited the whole video for me. This is the new Video Editor in ... - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/shorts/4EV_VrGxL1A&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1nsjNwdStqyAmMBi6ObKjZ",
-      "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:10347303388123574674": {
@@ -74,27 +53,6 @@
       "ts": "2026-11-18T23:07:09+00:00",
       "title": "Compare Genspark vs. Polar in 2026 - Slashdot",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://slashdot.org/software/comparison/Genspark-vs-Polar-Browser/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1by-obXTdR7knaYpI5jLFf",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5457795237339784095": {
-      "ts": "2026-11-18T22:51:33+00:00",
-      "title": "Godot's Controversial New Sponsor: What is <b>Manus AI</b>? | daily.dev",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://daily.dev/posts/godot-s-controversial-new-sponsor-what-is-manus-ai--ub8zum7ql&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0ungtMB1KtjQdfllef3kS6",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:8346469589132829893": {
-      "ts": "2026-11-18T20:39:03+00:00",
-      "title": "8 New Games Made In Flutter - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://youtu.be/qguQ7lfj2EI&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2XaVUtOIoDLud__-BoGTLD",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:12220214405881328615": {
-      "ts": "2026-11-18T20:13:47+00:00",
-      "title": "Compare Everyday vs. Microsoft Copilot in 2026",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://slashdot.org/software/comparison/Everyday-vs-Microsoft-Copilot/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0zQMbjS7RulZPy7hD5P3FM",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -179,13 +137,6 @@
       "ts": "2026-11-19T05:32:19+00:00",
       "title": "<b>Manus–AI</b> Just Updated: A New Repository Without an Official Release + Video - LinkedIn",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/undercode-news_manusai-just-updated-a-new-repository-without-activity-7529035299591524353-BfA6&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3vvPyWU8gc9iu2X7tA5HRE",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:5775540237769534977": {
-      "ts": "2026-11-18T20:28:54+00:00",
-      "title": "An AI Strategy in Search of a Business Model - The Fershman Journal",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://fershman.com/articles/an-ai-strategy-in-search-of-a-business-model&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3Ws5Kxdop304JAVhzRoKu6",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -2288,13 +2239,6 @@
       "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI News",
       "big": false
-    },
-    "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/": {
-      "ts": "2026-11-18T21:35:43+00:00",
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "source": "Google DeepMind News",
-      "big": true
     },
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/": {
       "ts": "2026-12-02T00:00:00+00:00",
@@ -6017,6 +5961,55 @@
       "ts": "2026-12-18T07:07:30+00:00",
       "title": "OpenAI Skydive vs <b>Manus AI</b> (Local Desktop vs Cloud Agent)",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://openskydivehub.com/compare/openskydive-vs-manus-ai&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3eu4lKjJGgWcD0H5vt4l3l",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "https://openai.com/index/human-oversight-of-ai-research": {
+      "ts": "2026-12-18T11:30:00+00:00",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://openai.com/index/faster-inference-with-etched": {
+      "ts": "2026-12-18T00:00:00+00:00",
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8601003729470264302": {
+      "ts": "2026-12-18T19:41:31+00:00",
+      "title": "NEW: Make Money With Automated AI Videos - Manus Creative Studio! - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dn82VzW67ybc&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2gLVasYhMBMpSTGxm8dLCL",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:704207293138677585": {
+      "ts": "2026-12-18T18:43:58+00:00",
+      "title": "AI Website Builder for Small Business - Manus",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://manus.im/business/website-builder&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2mB1GGhj0iYuQesJlCREOC",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11127347759961435966": {
+      "ts": "2026-12-18T18:41:51+00:00",
+      "title": "GoHighLevel AI Agent &amp; HighLevel MCP Integration - Manus",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://manus.im/connectors/highlevel&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3cV0X3SpquZk8CTM6mDrjw",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16288851038194913281": {
+      "ts": "2026-12-18T15:25:15+00:00",
+      "title": "AI Tool Categories | ToolsLister",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://toolslister.com/categories&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1f_qQAzbkxDqYiN-DMezkS",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:196443649276066085": {
+      "ts": "2026-12-18T02:32:22+00:00",
+      "title": "Vyra: AI Video Editor for Android - Free App - AppBrain",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.appbrain.com/app/vyra-ai-video-editor/com.usevyra.android&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2Np9tE-Eoniaghp3ZuyDvy",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
