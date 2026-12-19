@@ -1,45 +1,10 @@
 {
   "seen": {
-    "tag:google.com,2013:googlealerts/feed:10347303388123574674": {
-      "ts": "2026-11-19T11:59:43+00:00",
-      "title": "Learn With Manus: Manus 101 · Zoom - Luma",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://luma.com/manus-qzws&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0v_e7corWQfkhslu5IZSjY",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:18293246989898847370": {
-      "ts": "2026-11-19T09:08:08+00:00",
-      "title": "Hendrycks Quits Advising AI Firms, Seeks a Race Moratorium - FourWeekMBA",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://fourweekmba.com/ai-hendrycks-quits-advising-ai-firms-seeks-a-race-moratorium/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1EmG8PlwNQ6peYUfTWwbSV",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:7005757592236427266": {
-      "ts": "2026-11-19T08:02:05+00:00",
-      "title": "How to Use <b>Manus AI</b>: The AI Agent That Does the Work (2026) - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D8_so_jAnBaM&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3LQwF_eLshbNU2FcqMmOzP",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:2871190563532318853": {
-      "ts": "2026-11-19T07:57:23+00:00",
-      "title": "One Prompt Built a Whole Deck in 5 Minutes — <b>Manus AI</b> - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/NurxyrEFs3s&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0jE9GzkHEycvQ0cc30eIWC",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "e09cca4d5251636c": {
       "ts": "2026-11-19T22:20:41+00:00",
       "title": "2.1.329",
       "link": "https://code.claude.com/docs/en/changelog#2-1-329",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
-      "ts": "2026-11-19T08:00:00+00:00",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "source": "OpenAI News",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:13159946897566415541": {
@@ -84,13 +49,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:179004521019886785": {
-      "ts": "2026-11-19T12:12:44+00:00",
-      "title": "Linus Liang's Post - LinkedIn",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/linusliang_the-nvidia-fallout-is-the-latest-example-activity-7528591216674906112-1L5h&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3gvoT4ftjmW2PlEWZ9mSey",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:1486518375335764181": {
       "ts": "2026-11-19T17:44:43+00:00",
       "title": "Majority of Executives Willing to Give AI Agents Autonomy Despite 77% Reporting ...",
@@ -102,13 +60,6 @@
       "ts": "2026-11-19T14:17:51+00:00",
       "title": "12 Best AI Agents That Can Automate Your Work in 2026 | Computing.net",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://computing.net/ai-agents-that-can-automate-your-work/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw04Q80i_g2rUX6Knkurh-WV",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:7311771221607258613": {
-      "ts": "2026-11-19T13:07:47+00:00",
-      "title": "Bitalpha AI Reviews 2026 - Convert Bitcoin to US dollars with a simple BTC/USD ... - NetReckon",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.netreckon.com/product-review/bitalpha-ai/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0t0BUuG97p-HUleqB4nslY",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -5997,6 +5948,27 @@
       "title": "Expanding our safeguards on AI research",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Anthropic News",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16741579143188018459": {
+      "ts": "2026-12-19T08:17:03+00:00",
+      "title": "Meta's Muse will use AI conversations to inform ads on Facebook and Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://adage.com/technology/meta/aa-muse-data-advertising-policy/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1oEDyalZEkt1WhTVzOnbim",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15655136384908548592": {
+      "ts": "2026-12-18T19:42:17+00:00",
+      "title": "3 AI Agents, 1 Launch: Muse vs Manus vs ChatGPT Dots - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/bIjHJLGYdgc&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1zHx9Mq_WEAaORpQfRqHzy",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": true
+    },
+    "tag:google.com,2013:googlealerts/feed:8266383978881159504": {
+      "ts": "2026-12-18T10:24:33+00:00",
+      "title": "Manus Creative Studio Gives FREE 60 Minutes of AI Video #<b>manus #ai</b> #videogeneration ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/1AerPGhPDzk&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1Gx1tsv_BSnpAZ-oueBuWW",
+      "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
   },
