@@ -1,12 +1,5 @@
 {
   "seen": {
-    "453fb6a2269cefe6": {
-      "ts": "2026-11-19T01:20:10+00:00",
-      "title": "2.1.328",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-328",
-      "source": "Claude Code changelog",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:10347303388123574674": {
       "ts": "2026-11-19T11:59:43+00:00",
       "title": "Learn With Manus: Manus 101 · Zoom - Luma",
@@ -49,13 +42,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:14680428068159691103": {
-      "ts": "2026-11-18T23:07:09+00:00",
-      "title": "Compare Genspark vs. Polar in 2026 - Slashdot",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://slashdot.org/software/comparison/Genspark-vs-Polar-Browser/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1by-obXTdR7knaYpI5jLFf",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "e09cca4d5251636c": {
       "ts": "2026-11-19T22:20:41+00:00",
       "title": "2.1.329",
@@ -68,20 +54,6 @@
       "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
       "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
       "source": "OpenAI News",
-      "big": false
-    },
-    "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/": {
-      "ts": "2026-11-19T00:00:00+00:00",
-      "title": "Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs",
-      "link": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
-    "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/": {
-      "ts": "2026-11-19T00:00:00+00:00",
-      "title": "Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText",
-      "link": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
-      "source": "Google Developers Blog - AI",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:13159946897566415541": {
@@ -138,34 +110,6 @@
       "title": "<b>Manus–AI</b> Just Updated: A New Repository Without an Official Release + Video - LinkedIn",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/undercode-news_manusai-just-updated-a-new-repository-without-activity-7529035299591524353-BfA6&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3vvPyWU8gc9iu2X7tA5HRE",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://openai.com/business/learn/deploying-daybreak-red": {
-      "ts": "2026-11-19T00:00:00+00:00",
-      "title": "Deploying Daybreak Red",
-      "link": "https://openai.com/business/learn/deploying-daybreak-red",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/business/learn/pr-scans-demo": {
-      "ts": "2026-11-19T00:00:00+00:00",
-      "title": "See PR scans in action",
-      "link": "https://openai.com/business/learn/pr-scans-demo",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/business/learn/codex-security-plugin-demo": {
-      "ts": "2026-11-19T00:00:00+00:00",
-      "title": "Explore the Codex Security Plugin",
-      "link": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
-      "ts": "2026-11-19T00:00:00+00:00",
-      "title": "Get started with Daybreak Blue",
-      "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "source": "OpenAI News",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:1486518375335764181": {
@@ -6010,6 +5954,62 @@
       "ts": "2026-12-18T02:32:22+00:00",
       "title": "Vyra: AI Video Editor for Android - Free App - AppBrain",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.appbrain.com/app/vyra-ai-video-editor/com.usevyra.android&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2Np9tE-Eoniaghp3ZuyDvy",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "4d150bf4f91b3190": {
+      "ts": "2026-12-19T00:08:53+00:00",
+      "title": "2.1.353",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-353",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+      "ts": "2026-12-18T00:00:00+00:00",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://openai.com/business/customer-stories/qodo": {
+      "ts": "2026-12-18T00:00:00+00:00",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11228816841480257109": {
+      "ts": "2026-12-18T23:10:55+00:00",
+      "title": "How to Connect AI Assistant to Meta Ads Manager via MCP - Creatify AI",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://creatify.ai/blog/how-to-connect-ai-assistant-to-meta-ads-manager&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0Rx8383CSCJdyrMcJyGp1N",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11406098109427791505": {
+      "ts": "2026-12-18T22:51:32+00:00",
+      "title": "Why Multi-Agent Swarms Stall (Manus &amp; CrewAI) - Exogram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://exogram.ai/blog/why-multi-agent-orchestrators-like-manus-and-crewai-stall-and-how-we-fixed-it&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw39-VnzhHqDszCAT9EMtYaN",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9642506274201583607": {
+      "ts": "2026-12-18T17:13:13+00:00",
+      "title": "NEW <b>Manus AI</b> Updates Are MASSIVE! - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DkDQE2SX7WPs&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3MHYoqLHRHJf64ZxAXy16e",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14662311999084285652": {
+      "ts": "2026-12-18T16:13:17+00:00",
+      "title": "Michael Chao e/acc             on X: &quot;Singapore is APAC's premier hub for cross-border ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/michaelchiu777/status/2133949722343940163&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3rrw5I-NtyP4nrXijlQIBd",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8146225303724594607": {
+      "ts": "2026-12-18T14:56:09+00:00",
+      "title": "<b>Manus Ai</b> Vs Chatgpt Vs Gemini Differences - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-ai-vs-chatgpt-vs-gemini-differences/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3zqbrBVQb7FeYSwsSVy-WL",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
