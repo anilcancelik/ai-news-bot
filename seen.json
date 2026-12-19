@@ -28,20 +28,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:901193224872372183": {
-      "ts": "2026-11-19T04:54:59+00:00",
-      "title": "An Open-Source AI Agent Project Without Published Releases + Video | UNDERCODE NEWS",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/undercode-news_manus-ai-just-updated-an-open-source-ai-activity-7529034958078910464-H3v7&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3DIlNMjhOAhhGsMdkYQ1_c",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:678360307478508385": {
-      "ts": "2026-11-19T02:17:05+00:00",
-      "title": "Armstrong Calls For AI Freedom - video Dailymotion",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailymotion.com/video/xbxurea&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2tW7iZ-1rQyfFEkjhcycol",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "e09cca4d5251636c": {
       "ts": "2026-11-19T22:20:41+00:00",
       "title": "2.1.329",
@@ -102,13 +88,6 @@
       "ts": "2026-11-19T12:12:44+00:00",
       "title": "Linus Liang's Post - LinkedIn",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/linusliang_the-nvidia-fallout-is-the-latest-example-activity-7528591216674906112-1L5h&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3gvoT4ftjmW2PlEWZ9mSey",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:7778141679733487318": {
-      "ts": "2026-11-19T05:32:19+00:00",
-      "title": "<b>Manus–AI</b> Just Updated: A New Repository Without an Official Release + Video - LinkedIn",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/undercode-news_manusai-just-updated-a-new-repository-without-activity-7529035299591524353-BfA6&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3vvPyWU8gc9iu2X7tA5HRE",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -6012,7 +5991,14 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-ai-vs-chatgpt-vs-gemini-differences/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3zqbrBVQb7FeYSwsSVy-WL",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
+    },
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "ts": "2026-12-18T00:00:00+00:00",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic News",
+      "big": false
     }
   },
-  "last_digest_date": "2026-12-18"
+  "last_digest_date": "2026-12-19"
 }
