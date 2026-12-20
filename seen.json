@@ -1,30 +1,9 @@
 {
   "seen": {
-    "tag:google.com,2013:googlealerts/feed:12389878884993904227": {
-      "ts": "2026-11-20T01:28:16+00:00",
-      "title": "Defender Block AI Sites: Custom Indicators - AI Agent Blocklist",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.aiagentblocklist.com/network/defender-block-ai-sites.php&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3UJMwRb4TK-ew4ItT355CD",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://www.anthropic.com/news/ipo-close": {
-      "ts": "2026-11-20T00:00:00+00:00",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "link": "https://www.anthropic.com/news/ipo-close",
-      "source": "Anthropic News",
-      "big": true
-    },
     "https://openai.com/index/combatting-adversarial-distillation": {
       "ts": "2026-11-20T10:00:00+00:00",
       "title": "Combatting adversarial distillation",
       "link": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/introducing-medchembench": {
-      "ts": "2026-11-20T00:00:00+00:00",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "link": "https://openai.com/index/introducing-medchembench",
       "source": "OpenAI News",
       "big": false
     },
@@ -91,67 +70,11 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:4846604633438470017": {
-      "ts": "2026-11-20T01:20:35+00:00",
-      "title": "Is <b>Manus AI</b> Safe? What Companies Should Know - AI Agent Blocklist",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.aiagentblocklist.com/ai-agents/manus-ai-security.php&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1hzTInWpUpXXA8JQrc0nty",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15746766737685986641": {
-      "ts": "2026-11-20T01:18:01+00:00",
-      "title": "Shadow AI Agents: Find the Agents Nobody Approved",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.aiagentblocklist.com/ai-agents/shadow-ai-agents.php&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3SdnLFc407TeCGAVHYAOVK",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:876505740129408622": {
-      "ts": "2026-11-20T00:55:43+00:00",
-      "title": "Bring back the FREE chat mode! : r/ManusOfficial - Reddit",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/ManusOfficial/comments/1y0i6vf/bring_back_the_free_chat_mode/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw26nWU94tEABG1nfrYOhhVm",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:2122617042048690773": {
-      "ts": "2026-11-19T23:43:58+00:00",
-      "title": "Spiron vs Manus: standing agents, and a bill that cannot run over.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://spiron.ai/vs/manus&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1hM_EjhB94aHuYnoU_R54F",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "db1b54608ebb86a7": {
       "ts": "2026-11-20T22:38:51+00:00",
       "title": "2.1.330",
       "link": "https://code.claude.com/docs/en/changelog#2-1-330",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/hebbia": {
-      "ts": "2026-11-20T00:00:00+00:00",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "link": "https://openai.com/business/customer-stories/hebbia",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/": {
-      "ts": "2026-11-20T00:00:00+00:00",
-      "title": "Check what your AI agents do before they do it, with Semantic governance policies",
-      "link": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
-    "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/": {
-      "ts": "2026-11-20T00:00:00+00:00",
-      "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
-      "link": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
-    "https://windsurf.com/changelog#3.14.30833#3.14.30833": {
-      "ts": "2026-11-20T00:00:00+00:00",
-      "title": "Windsurf 3.14.30833",
-      "link": "https://docs.devin.ai/desktop/changelog#v3-14-30833",
-      "source": "Windsurf Changelog",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:14256242310895676664": {
@@ -5961,6 +5884,34 @@
       "ts": "2026-12-19T12:40:19+00:00",
       "title": "AI - YouTube",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLskSvQp5N866fUZJyUBzFJk8E6F-GJSFy&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0__SApGA4rjaDKoM884nYw",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:4229846983307749177": {
+      "ts": "2026-12-19T23:22:20+00:00",
+      "title": "<b>Manus AI</b> vs Grok Bot: Don't Waste Your Budget! (2026) - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/BpzIOgyH-hI&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3XI2kos9pa0Q-YOisjW0mi",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15648303819661502604": {
+      "ts": "2026-12-19T23:13:40+00:00",
+      "title": "Manus Desktop Ai Agent - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-desktop-ai-agent/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2ye9ZtgXAesplZEtS2SLVv",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16027391770335847004": {
+      "ts": "2026-12-19T20:14:39+00:00",
+      "title": "Best AI Agent Platforms 2026: 4 Tools Compared",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://aicommet.com/ai-agent-platforms&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3KJ8mMSjjMW0RkJjqU8qH0",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5906050684709187609": {
+      "ts": "2026-12-19T14:50:49+00:00",
+      "title": "<b>Manus AI</b> (@darrendamz.sole.9) - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/darrendamz.sole.9%3Flocale%3Deo_EO&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0ckYLC0m-QsougaPVg8cF7",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
