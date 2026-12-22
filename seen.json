@@ -1,26 +1,5 @@
 {
   "seen": {
-    "tag:google.com,2013:googlealerts/feed:16559605594372633805": {
-      "ts": "2026-11-22T13:56:30+00:00",
-      "title": "Silicon Valley nerds are becoming masters of war, money and politics - AFR",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.afr.com/world/north-america/silicon-valley-nerds-are-becoming-masters-of-war-money-and-politics-20261122-p61fr4&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3kvWsgdVfIU3vrEdC-taSr",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:6244290666512552160": {
-      "ts": "2026-11-22T07:36:25+00:00",
-      "title": "Senior Customer Solutions Specialist - <b>Manus AI</b> - BeBee",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://bebee.com/sg/jobs/senior-customer-solutions-specialist-manus-ai-singapore--fj-2480844097&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2BbqrsP0jNxUVdcMOjm4iK",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:16931743675618138586": {
-      "ts": "2026-11-22T07:18:45+00:00",
-      "title": "AI app builders and agents: pricing and plans compared (November 2026) - Nedanote",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nedanote.com/en-gb/c/ai-build/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw18QMmeUJ4SMJUbPmhJ3FN-",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:15774046436357782177": {
       "ts": "2026-11-22T20:50:27+00:00",
       "title": "AI Autonomous Coding Agents | 15+ Tools (2026)",
@@ -53,20 +32,6 @@
       "ts": "2026-11-22T17:12:25+00:00",
       "title": "Manoj Niwantha on Reels - Facebook",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/manoj.cool.944/videos/1187386200622665/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1IB-hUDUhcHKXmTT4x79UG",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15364694645728046738": {
-      "ts": "2026-11-22T10:12:09+00:00",
-      "title": "<b>Manus AI</b> Monetization Tutorial - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DvwNUwxaVkQ4&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3H8CV1HONJ3DnE5j0Yr_fS",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:11012609349647933395": {
-      "ts": "2026-11-22T11:57:26+00:00",
-      "title": "Manus price UK (November 2026): every plan and what it costs in pounds - Nedanote",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nedanote.com/en-gb/manus/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0fr6ejXG-FoNNW_OyHKH7c",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -6038,6 +6003,76 @@
       "ts": "2026-12-21T11:22:47+00:00",
       "title": "Heicoders Academy on X: &quot;GA100 learner Xavier Luah talked a friend into buying a 360 ...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/heicoders/status/2134846345764851941&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3h1G1-dAQFPD8wUOHYv13r",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/": {
+      "ts": "2026-12-21T00:00:00+00:00",
+      "title": "Getting the most out of Opus 5.6",
+      "link": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://openai.com/index/opening-an-openai-office-in-canada": {
+      "ts": "2026-12-22T00:00:00+00:00",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+      "ts": "2026-12-22T14:02:46+00:00",
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind News",
+      "big": false
+    },
+    "https://cohere.com/blog/from-ai-agents-to-human-agency": {
+      "ts": "2026-12-22T00:00:00+00:00",
+      "title": "From AI agents to human agency: four trends to watch in 2027",
+      "link": "https://cohere.com/blog/from-ai-agents-to-human-agency",
+      "source": "The Cohere Blog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14522295412179050139": {
+      "ts": "2026-12-22T01:13:23+00:00",
+      "title": "Autonomous AI Agent Prompt Templates (Manus-Style Workflows, Free) - Menus AI",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://menusai.im/tools/manus-vs-agent-prompt-templates&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2SHnYLZHbbqMqL9sDNMalI",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10164177337655913447": {
+      "ts": "2026-12-21T23:59:20+00:00",
+      "title": "<b>Manus AI</b> Competitor Pricing Analysis - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/fb-answers/manus-ai-competitor-pricing-analysis/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0Sl4nSzpewNUElaN5k-p0M",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15701503007680149788": {
+      "ts": "2026-12-21T23:53:45+00:00",
+      "title": "<b>Manus Ai</b> Agent Interface Task Automation - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-ai-agent-interface-task-automation/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0DK7988b46zuK87-pm_Xf8",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8138549404415718422": {
+      "ts": "2026-12-21T21:09:13+00:00",
+      "title": "<b>Manus AI</b> Subscription Cancellation - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/fb-answers/manus-ai-subscription-cancellation/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3wx4wy1xg2Njzcg_kT2czg",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5785329895175628166": {
+      "ts": "2026-12-21T18:52:37+00:00",
+      "title": "Meta Acquires <b>Manus AI</b> for $2 Billion | The Future of AI Agents &amp; Automation - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/wX9nAf3nKS0&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2w_JMOtKrppGAQXylqTr9C",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9973125448441487874": {
+      "ts": "2026-12-21T18:10:04+00:00",
+      "title": "How to Use <b>Manus AI</b> App - Facebook",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/fb-answers/how-to-use-manus-ai-app/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3w2PkhStB0OMU4uPmZWeuh",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
