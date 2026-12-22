@@ -56,13 +56,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "https://openai.com/index/perplexity-and-intelligence": {
-      "ts": "2026-11-22T00:00:00+00:00",
-      "title": "Perplexity and Intelligence",
-      "link": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI News",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:15774046436357782177": {
       "ts": "2026-11-22T20:50:27+00:00",
       "title": "AI Autonomous Coding Agents | 15+ Tools (2026)",
@@ -5912,6 +5905,118 @@
       "ts": "2026-12-20T15:54:55+00:00",
       "title": "Manus Meta Comprou - Instagram",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-meta-comprou/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1IcYxv39fsdxgDrxhPcW8Q",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "34a20408a48795a5": {
+      "ts": "2026-12-22T00:10:46+00:00",
+      "title": "2.1.354",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-354",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "https://www.anthropic.com/news/updating-claudes-constitution": {
+      "ts": "2026-12-21T00:00:00+00:00",
+      "title": "Updating Claude’s constitution",
+      "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": "Anthropic News",
+      "big": false
+    },
+    "https://www.anthropic.com/news/piloting-a-speed-limit": {
+      "ts": "2026-12-21T00:00:00+00:00",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic News",
+      "big": false
+    },
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+      "ts": "2026-12-21T00:00:00+00:00",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic News",
+      "big": true
+    },
+    "https://claude.com/blog/claude-3d-builds": {
+      "ts": "2026-12-21T00:00:00+00:00",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "link": "https://claude.com/resources/articles/claude-3d-builds",
+      "source": "Claude Blog",
+      "big": false
+    },
+    "https://openai.com/index/introducing-gpt-6-2-cyber": {
+      "ts": "2026-12-21T00:00:00+00:00",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "big": true
+    },
+    "https://openai.com/business/learn/firmware-vulnerability-research-with-codex": {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "Firmware Vulnerability Research With Codex",
+      "link": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "source": "OpenAI News",
+      "big": false
+    },
+    "https://developers.googleblog.com/using-decision-models-with-a2ui/": {
+      "ts": "2026-12-21T00:00:00+00:00",
+      "title": "Using decision models with A2UI",
+      "link": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "source": "Google Developers Blog - AI",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2335278145836631618": {
+      "ts": "2026-12-21T20:07:42+00:00",
+      "title": "texas cat Price, TEXCAT Price, Live Charts, and Marketcap - Coinbase Germany",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.coinbase.com/en-de/price/texas-cat-solana-cb15918d&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2aQyBaqNfGoELNLkpz1Mbm",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1027378035375699010": {
+      "ts": "2026-12-21T17:20:13+00:00",
+      "title": "Carriage Japan opens inside a midnight teal subway car - Manus Marketplace",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://manus.im/nl/marketplace/templates/carriage-ja&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3ZfNsXSdoIzkHDLfzFhf3g",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5427039510669964469": {
+      "ts": "2026-12-21T17:12:39+00:00",
+      "title": "Inside Our Harvest Bouquet AI Video Workshop #shorts - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/FntIB0Y0SGo&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1tf90t96z_F_kE-EM9Dgmn",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12243686523106230938": {
+      "ts": "2026-12-21T15:29:51+00:00",
+      "title": "Nearly sixty thousand glowing dots greet me in Kin Japan - Marketplace Manus",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://manus.im/id/marketplace/templates/kin-ja&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1YLe2bfhsJnSqLAZalXZqC",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:3765153477112785881": {
+      "ts": "2026-12-21T14:34:00+00:00",
+      "title": "Erin | AI Agent - TestingCatalog AI News (Page 15)",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.testingcatalog.com/author/erin/page/15/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw07sHHwdrevW-0R6VwxtL4P",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14498994755548641832": {
+      "ts": "2026-12-21T12:57:56+00:00",
+      "title": "Taskade: Features, Pricing &amp; Alternatives - AI CentralHub",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://ai-centralhub.com/tool/taskade&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw24h0TXncBfA_YW5UoHo9HA",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8257030694125606896": {
+      "ts": "2026-12-21T03:00:08+00:00",
+      "title": "AI Chatbots &amp; APIs – Page 9 - FreakyJolly",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://freakyjolly.com/category/ai-chatbots-apis/page/9/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw28HcXxnEKVPckUn6XWGcEE",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1794439235176562276": {
+      "ts": "2026-12-20T22:56:46+00:00",
+      "title": "Manus, the AI agent being talked about as the next 'Devin'—what can it do? - TechPana",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://techpana.com/en/manus-ai-agent-capabilities-and-global-impact/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0f84O-G_VRjnnoYgL_p0Eb",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
