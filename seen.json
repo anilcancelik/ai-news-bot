@@ -14,46 +14,11 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:13478027405892947346": {
-      "ts": "2026-11-22T23:48:27+00:00",
-      "title": "Gamma AI Pro Your Mail Yearly - CheaperGames",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://cheapergames.in/product/gamma-ai-pro-your-mail/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3KljFzCtWGW7oyaq4K7yIl",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "431c35ed44da9e35": {
       "ts": "2026-11-23T21:40:51+00:00",
       "title": "2.1.331",
       "link": "https://code.claude.com/docs/en/changelog#2-1-331",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://claude.com/blog/zero-data-retention-with-enterprise-frontier-safeguards": {
-      "ts": "2026-11-23T00:00:00+00:00",
-      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "link": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-      "source": "Claude Blog",
-      "big": true
-    },
-    "https://claude.com/blog/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data": {
-      "ts": "2026-11-23T00:00:00+00:00",
-      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
-      "link": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-      "source": "Claude Blog",
-      "big": false
-    },
-    "https://claude.com/blog/introducing-claude-ship": {
-      "ts": "2026-11-23T00:00:00+00:00",
-      "title": "Introducing Claude Ship",
-      "link": "https://claude.com/resources/articles/introducing-claude-ship",
-      "source": "Claude Blog",
-      "big": true
-    },
-    "https://claude.com/blog/enterprise-guide-to-securing-coding-agents": {
-      "ts": "2026-11-23T00:00:00+00:00",
-      "title": "The enterprise guide to securing coding agents",
-      "link": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-      "source": "Claude Blog",
       "big": false
     },
     "https://openai.com/index/introducing-shirudo": {
@@ -82,20 +47,6 @@
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "source": "Google DeepMind News",
-      "big": false
-    },
-    "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/": {
-      "ts": "2026-11-23T00:00:00+00:00",
-      "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
-      "link": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
-    "https://cohere.com/blog/ai-readiness-assessment": {
-      "ts": "2026-11-23T00:00:00+00:00",
-      "title": "AI readiness assessment: Is your enterprise prepared?",
-      "link": "https://cohere.com/blog/ai-readiness-assessment",
-      "source": "The Cohere Blog",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:7875354624617016594": {
@@ -6129,6 +6080,41 @@
       "ts": "2026-12-21T21:45:56+00:00",
       "title": "<b>Manus AI</b> Latest Version Free Download 2026 - YouTube",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLIjPJ6WyJ3Rs&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2KVKIB4lsP5PY_Dcqm3W1r",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "60f3abb48b545f13": {
+      "ts": "2026-12-23T00:11:12+00:00",
+      "title": "2.1.356",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-356",
+      "source": "Claude Code changelog",
+      "big": false
+    },
+    "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
+      "ts": "2026-12-22T00:00:00+00:00",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "Google Developers Blog - AI",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2764849527622643111": {
+      "ts": "2026-12-22T20:15:37+00:00",
+      "title": "Henry Yang's Post - LinkedIn",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/henry-yang-654098355_hello-linkedin-im-henry-ive-spent-more-activity-7541200913936539648-dHXF&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2r69d4Af2N08tpH2ciIQ0d",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14757350412554076998": {
+      "ts": "2026-12-22T16:27:37+00:00",
+      "title": "<b>Manus AI</b> Valuation (2026): $338K to $675K, Est. $278K Revenue | Vangal",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://vangal.com/saas-valuations/company/manus-im&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2-LDzIb67zACIBnJHevnq0",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:9803301758383674411": {
+      "ts": "2026-12-22T14:53:59+00:00",
+      "title": "<b>Manus AI</b>员工评价 - Jobstore",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jobstore.com/sg-zh/company/1581913/manus-ai/reviews/2597653&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1Xd-1Hq8I8jZlX6sqkDeEQ",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
