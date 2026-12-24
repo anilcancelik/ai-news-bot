@@ -1,19 +1,5 @@
 {
   "seen": {
-    "431c35ed44da9e35": {
-      "ts": "2026-11-23T21:40:51+00:00",
-      "title": "2.1.331",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-331",
-      "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://openai.com/index/introducing-shirudo": {
-      "ts": "2026-11-23T21:20:00+00:00",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "link": "https://openai.com/index/introducing-shirudo",
-      "source": "OpenAI News",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:16817138163185228676": {
       "ts": "2026-11-24T07:30:44+00:00",
       "title": "Black Friday AI Tool Deals 2026: Discounts, Prices &amp; Dates - ScriptByAI",
@@ -35,27 +21,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:5547441932224829521": {
-      "ts": "2026-11-23T22:02:03+00:00",
-      "title": "Could an AI agent build your website? 3 steps, from one 22-minute vide... | TikTok",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tiktok.com/%40ai.founderz/video/7711458505722498326&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2JB5IkVjM56z1k86z9LqLl",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://claude.com/blog/skills-over-mcp-tasks-and-more": {
-      "ts": "2026-11-24T00:00:00+00:00",
-      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "link": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "source": "Claude Blog",
-      "big": false
-    },
-    "https://claude.com/blog/install-as-app": {
-      "ts": "2026-11-24T00:00:00+00:00",
-      "title": "Turn artifacts into Mac and Windows apps",
-      "link": "https://claude.com/resources/articles/install-as-app",
-      "source": "Claude Blog",
-      "big": false
-    },
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
       "ts": "2026-11-24T13:00:00+00:00",
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -67,20 +32,6 @@
       "ts": "2026-11-24T11:00:00+00:00",
       "title": "Searching for distant planets with Astra",
       "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/intentful-dots": {
-      "ts": "2026-11-24T00:00:00+00:00",
-      "title": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/ifood": {
-      "ts": "2026-11-24T00:00:00+00:00",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI News",
       "big": false
     },
@@ -173,20 +124,6 @@
       "title": "2.1.332",
       "link": "https://code.claude.com/docs/en/changelog#2-1-332",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/clay-plugins-openai": {
-      "ts": "2026-11-24T00:00:00+00:00",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/": {
-      "ts": "2026-11-24T00:00:00+00:00",
-      "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
-      "link": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-      "source": "Google Developers Blog - AI",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:5482444985585275619": {
@@ -6143,6 +6080,48 @@
       "ts": "2026-12-23T07:25:30+00:00",
       "title": "<b>Manus AI</b>: The 29-Tool Agent Sparks DeepSeek Buzz &amp; Wrapper Debate - YouTube",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D4FocJPIzw3Y&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3qdT2x_202WXy4N0sEzaah",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15887334875283529956": {
+      "ts": "2026-12-23T22:06:27+00:00",
+      "title": "<b>manus ai</b>: running 50 social media accounts by itself while you're asleep - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DhTjixlzTI8/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw18FlXFgOwgsVYzURxeVom6",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2594046595904610596": {
+      "ts": "2026-12-23T21:08:17+00:00",
+      "title": "<b>Manus Ai</b> + Affiliate Marketing = PROFIT! [Copy This Framework] - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DWfJBi2zeD8A&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3IU9wjFB5hdYHx9_UuPoPB",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5059018712991759286": {
+      "ts": "2026-12-23T16:57:19+00:00",
+      "title": "Resemble Ai Platform Interface - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/resemble-ai-platform-interface/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1QtcYLgyX1PqBUgcF-azMD",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16144705893787719548": {
+      "ts": "2026-12-23T16:00:03+00:00",
+      "title": "<b>Manus Ai</b> Who Owns It - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-ai-who-owns-it/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0H7pX7HV4xH8czUKG43vBQ",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12324954203541982250": {
+      "ts": "2026-12-23T15:54:09+00:00",
+      "title": "Manus Effect - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-effect/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw355t2wJ-ErXakb-y_GE_ms",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13481487885058084718": {
+      "ts": "2026-12-23T10:16:13+00:00",
+      "title": "250+ Best Meta Glasses Gen 2 Apps for iPhone (2026) | Free &amp; Paid - AppsHunter.io",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://appshunter.io/ios/topics/meta-glasses-gen-2&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0YUn4h2WCeXnQng2phgrG0",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
