@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
-      "ts": "2026-11-24T13:00:00+00:00",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/index/searching-for-distant-planets-with-astra": {
-      "ts": "2026-11-24T11:00:00+00:00",
-      "title": "Searching for distant planets with Astra",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI News",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:6578943326862705603": {
       "ts": "2026-11-24T17:40:46+00:00",
       "title": "DeFi Warhol on X: &quot;AI tools that completely fumbled their hype: - OpenClaw - Bolt - Qodo",
@@ -32,55 +18,6 @@
       "ts": "2026-11-24T16:46:00+00:00",
       "title": "Run Your Business with Manus · Luma | <b>Manus AI</b> - LinkedIn",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/manus-im_run-your-business-with-manus-luma-activity-7531010054712446976-K253&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1VyNJAO6Z79cYXMRAkiNno",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:4195611554811275646": {
-      "ts": "2026-11-24T14:25:34+00:00",
-      "title": "<b>Manus AI</b> vs Claude – Which AI Tool Should You Use (2026 Honest Review) - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DqSwIVUN8HJU&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0-qMgiAGyLGjMZd8MpyFlT",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:12008988340720606835": {
-      "ts": "2026-11-24T14:17:47+00:00",
-      "title": "Does anyone still use Manus? - Facebook",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/groups/698593531630485/posts/1800276804795480/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1jSbDp4G3-hs88gh-xcBuj",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:16219610673469699573": {
-      "ts": "2026-11-24T14:04:03+00:00",
-      "title": "OMG! ColorOS 17 Mind Pilot <b>Manus AI</b> Agent is INSANE! OnePlus, OPPO &amp; Realme Must Try!",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DrDgXblgiOCg&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3EF2jiY7UmEc_8mAlYySI_",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:17824382069973803322": {
-      "ts": "2026-11-24T12:25:52+00:00",
-      "title": "Manus Max is 33% off this Black Friday : r/ManusOfficial - Reddit",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/ManusOfficial/comments/1y4awa1/manus_max_is_33_off_this_black_friday/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0OM8f6bvPwXfr4aFITxgkd",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:425781469662077697": {
-      "ts": "2026-11-24T11:42:31+00:00",
-      "title": "How to Install and Setup Cline AI in Visual Studio Code - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DePHgM_OTAPc&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1aE55P8ZCefS2Ugw2RcYvD",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:3388247983148641622": {
-      "ts": "2026-11-24T09:12:50+00:00",
-      "title": "<b>Manus AI</b> Latest Version Free Download 2026 - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLTlz3rfVq_so&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3_Zh4ehoqw2w62WcjXzLRB",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:16862498060515817834": {
-      "ts": "2026-11-24T08:55:42+00:00",
-      "title": "Best <b>Manus AI</b> Alternative for Long-Form Character Storytelling - Magiclight.AI",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://magiclight.ai/alternatives/manus-ai-alternative/%3Fcode%3Dcms&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3NcmVJDxQJDe4wFHBl2dTL",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -145,20 +82,6 @@
       "title": "<b>Manus AI</b> for Business Automation Training in Thimphu, Bhutan - ProgNXT",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://prognxt.com/events/manus-ai-for-business-automation-training/bhutan/august-2026&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1WZlxpOxp6YHHPgW5SiwmH",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:9289560398662710786": {
-      "ts": "2026-11-24T11:34:33+00:00",
-      "title": "<b>Manus AI</b> Video Alternatives for Motion Graphics (2026) - Fluos",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fluos.io/blog/manus-ai-video-alternatives&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2ahqDI3BTNXPWyyBDAygSK",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": {
-      "ts": "2026-11-24T13:07:53+00:00",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source": "Google DeepMind News",
       "big": false
     },
     "https://windsurf.com/changelog#3.15.14#3.15.14": {
@@ -6143,6 +6066,41 @@
       "ts": "2026-12-23T10:19:46+00:00",
       "title": "Market Master AI vs <b>Manus AI</b>: features and pricing compared | Hypernova AI Inc.",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.marketmaster.media/compare/vs-manus-ai.html&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3j7wGsZgX-v5FMyqIl7YpJ",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16780470653385291417": {
+      "ts": "2026-12-24T13:09:17+00:00",
+      "title": "Free AI Masterclass for Business Owners 40+ | Day 1 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DGor2zNIJnTc&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3RGH82yQwzrcRVZDXqmbzV",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14583961464168846188": {
+      "ts": "2026-12-24T04:25:26+00:00",
+      "title": "Cue &amp; Connect | By Manus Fellow · eddyhdzg",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://eddyhdzg.com/events/2f9c9a37-45c4-4bad-a1b7-c9f68b377e49&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1xBTuoDWvIadmjspT7Zd23",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5745817103441791904": {
+      "ts": "2026-12-24T04:15:43+00:00",
+      "title": "<b>Manus Ai</b> Vs Perplexity Ai Comparison - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/manus-ai-vs-perplexity-ai-comparison/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2v9aDN3G-kJJJD9jEXMHA0",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1365875105891064288": {
+      "ts": "2026-12-24T02:29:11+00:00",
+      "title": "Manus: Features, Pricing &amp; GDPR Check - KIFOX",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://kifox.ai/en/ai-tools/manus/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0KaiIjHN6Sx_t3TqHfIsUX",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:5405587116614977143": {
+      "ts": "2026-12-23T17:54:35+00:00",
+      "title": "Preeti Sanodiya on X: &quot;OPPO ColorOS 17 December Update: 9 Phones Get AI Scam ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/SanodiyaPr33198/status/2135700643511984300&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1Ds_RaEXMVn9IarvZ7lp53",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
