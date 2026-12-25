@@ -1,12 +1,5 @@
 {
   "seen": {
-    "f7307c50177896cc": {
-      "ts": "2026-11-25T01:37:45+00:00",
-      "title": "2.1.332",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-332",
-      "source": "Claude Code changelog",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:285093642446394611": {
       "ts": "2026-11-25T10:11:26+00:00",
       "title": "From One Image to a Full Short Video with <b>Manus AI</b> - YouTube",
@@ -18,20 +11,6 @@
       "ts": "2026-11-25T10:06:26+00:00",
       "title": "From One Image to a Full Short Video with <b>Manus AI</b> - Instagram",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel9/reel/DgKRUTTPy1p/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2XlD1SGyXP3MeyFpSdIPVr",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:6688922603765805576": {
-      "ts": "2026-11-25T01:09:18+00:00",
-      "title": "ManyMotions - Awesome MCP Servers",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://mcpservers.org/servers/manymotions-com-mcp&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2UbX6ixg_D9X-8JMM2KYP4",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15479530686599159522": {
-      "ts": "2026-11-25T01:01:02+00:00",
-      "title": "entertainment withai - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://youtube.com/%40entertainmentwithai-rs%3Fsi%3DUo_Z102kE0XKXFiJ&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1AEY7O_6Oxut5a2ZpLayNt",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -88,13 +67,6 @@
       "ts": "2026-11-25T08:57:45+00:00",
       "title": "<b>Manus AI</b> Review (2026): Manus 2.0, Credits &amp; Plans | OmniNav",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://omni-nav.com/en/sites/609.html&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3KwYWUCbeFPsz-r-ZKpXJf",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:9303406733470357563": {
-      "ts": "2026-11-25T01:27:49+00:00",
-      "title": "Free AI Storytelling Chat Platforms - Facebook",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/fb-answers/free-ai-storytelling-chat-platforms/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3hV_aD08xdQenN05sEK9nV",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -6152,7 +6124,56 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/hidecloud_when-we-started-building-manus-ai-we-refused-activity-7541903058868457472-sJvU&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2zE3C38Bzz6cE0TK7GDN8T",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
+    },
+    "https://windsurf.com/changelog#3.18.13#3.18.13": {
+      "ts": "2026-12-25T00:00:00+00:00",
+      "title": "Windsurf 3.18.13",
+      "link": "https://docs.devin.ai/desktop/changelog#v3-18-13",
+      "source": "Windsurf Changelog",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:4897299195675880703": {
+      "ts": "2026-12-25T02:52:12+00:00",
+      "title": "AI Agent Tools and Guides | Penchan",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://penchan.co/en/agent/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3v61ptvqEbF4kSx49f0axj",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:6658005420184388511": {
+      "ts": "2026-12-25T02:27:12+00:00",
+      "title": "Can <b>Manus AI</b> be used in the office? Tasks to delegate to 2.0, pricing, and contracts - note",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://note.com/smart_eight/n/n0ccce064543b%3Fhl%3Den&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2FWzC1LOAItX2-Cszt_45t",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:8573361798970714891": {
+      "ts": "2026-12-25T01:02:56+00:00",
+      "title": "Prudence T.'s Post - LinkedIn",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/prudence-tai_2026-reflections-1-things-have-changed-activity-7542023629845245953-1jgR&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3k6M6zcKDDa-8LPMsfssEB",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10293842960906149743": {
+      "ts": "2026-12-25T00:26:13+00:00",
+      "title": "試試新的影片剪輯ＡＩ - Threads",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.threads.com/%40fefeyaya/post/DhWSF4hmOWF/httpsmanusiminvitationkv5bluk0aaututm_sourceinvitationutm_mediumsocialutm_campai/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2l_p_cvSg9oBx1bXRirbf1",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1353164636276568470": {
+      "ts": "2026-12-24T23:40:03+00:00",
+      "title": "300 FREE CREDITS DAILY? <b>MANUS AI</b> DOES TASKS #AI #AITOOLS #SHORTS - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/KAV_ZT2wok0&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw05NF-gENYWYZySOst1BW-i",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:4070120805075199201": {
+      "ts": "2026-12-24T22:19:53+00:00",
+      "title": "AI Solutions: Fix AI Sites, Automate Work | Mc Starters",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://mcstarters.com/services/ai-solutions/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2g5EvAO7Y8oIVGBfWI0a4V",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
     }
   },
-  "last_digest_date": "2026-12-24"
+  "last_digest_date": "2026-12-25"
 }
