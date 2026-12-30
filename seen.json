@@ -1,31 +1,10 @@
 {
   "seen": {
-    "tag:google.com,2013:googlealerts/feed:15493940379719552364": {
-      "ts": "2026-11-30T01:29:49+00:00",
-      "title": "AI Articles &amp; In-Depth Technical Guides | Boudofi",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://boudofi.com/en/category/ai/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3zWTkltZTKZQDHfYO8JC4G",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "36ebd6d7ae472ed6": {
       "ts": "2026-11-30T22:36:33+00:00",
       "title": "2.1.333",
       "link": "https://code.claude.com/docs/en/changelog#2-1-333",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://claude.com/blog/claude-projects-beta-on-team-and-enterprise": {
-      "ts": "2026-11-30T00:00:00+00:00",
-      "title": "Claude projects are now in beta on Team and Enterprise plans",
-      "link": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-      "source": "Claude Blog",
-      "big": true
-    },
-    "https://claude.com/blog/claude-mythos-5-2-in-aws-govcloud": {
-      "ts": "2026-11-30T00:00:00+00:00",
-      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-      "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "source": "Claude Blog",
       "big": false
     },
     "https://openai.com/business/customer-stories/netomi-2026": {
@@ -35,40 +14,12 @@
       "source": "OpenAI News",
       "big": false
     },
-    "https://openai.com/index/people-must-remain-in-control-of-the-future": {
-      "ts": "2026-11-30T00:00:00+00:00",
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/smart-biz-it-dots": {
-      "ts": "2026-11-30T00:00:00+00:00",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/": {
-      "ts": "2026-11-30T00:00:00+00:00",
-      "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
-      "link": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
     "https://mistral.ai/news/mistral-multimodal-embed/": {
       "ts": "2026-11-30T12:00:18+00:00",
       "title": "Introducing Mistral Multimodal Embed",
       "link": "https://mistral.ai/news/mistral-multimodal-embed",
       "source": "Mistral AI News",
       "big": true
-    },
-    "https://cohere.com/blog/what-is-an-agent-harness": {
-      "ts": "2026-11-30T00:00:00+00:00",
-      "title": "What is an agent harness and why does it matter?",
-      "link": "https://cohere.com/blog/what-is-an-agent-harness",
-      "source": "The Cohere Blog",
-      "big": false
     },
     "tag:google.com,2013:googlealerts/feed:5504516533637690228": {
       "ts": "2026-11-30T19:06:59+00:00",
@@ -172,20 +123,6 @@
       "ts": "2026-11-30T05:02:24+00:00",
       "title": "Google I/O 2026 Breakthroughs: Veo, Gemini 2.0 &amp; Workspace AI | Boudofi AI Guides",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://boudofi.com/en/category/ai/google-io-2026-summary/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0KMpVA6yd3DSnv6phZM4NG",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:16675566357376576824": {
-      "ts": "2026-11-30T01:30:29+00:00",
-      "title": "AI agents guides | Jonathan AI",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://jonathanai.io/topics/agents&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1MWj0zyrmy24cjkOsMlMe1",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:17649683860760435162": {
-      "ts": "2026-11-30T00:06:59+00:00",
-      "title": "Use Brand Armor AI from ChatGPT, Claude, Cursor and 15+ AI agents",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.brandarmor.ai/ai-agents&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0YfuO_kf7D2ZZQYHdVDduA",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -6115,6 +6052,27 @@
       "ts": "2026-12-29T07:46:54+00:00",
       "title": "Best New Ai Writing Tools 2026 News - Instagram",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/best-new-ai-writing-tools-2026-news/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw060bgFlR9PW4lKtxdqdh6o",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11156114154844452899": {
+      "ts": "2026-12-29T21:53:10+00:00",
+      "title": "Sunum.App: AI Video &amp; Slides for Android - AppBrain",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.appbrain.com/app/sunum-app-ai-video-slides/app.sunum&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0iyPrB-eAP0b5KXOnTnHQv",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12585551121271133381": {
+      "ts": "2026-12-29T11:10:45+00:00",
+      "title": "is their any way to jailbreak chatgpt or any other ai ? : r/AIJailbroken - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/AIJailbroken/comments/1ywdddm/is_their_any_way_to_jailbreak_chatgpt_or_any/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw05CciuXmWsR0DdhmBvkIVa",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10215475023466354456": {
+      "ts": "2026-12-29T07:03:31+00:00",
+      "title": "Romily AI chat- get 100 free gems! Stories are super detailed!! Come join the fun! - Reddit",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/aiinvitecodes/comments/1yw7a58/romily_ai_chat_get_100_free_gems_stories_are/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw04sKep5TyEmCEmAsc6Jai3",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
