@@ -7,13 +7,6 @@
       "source": "Claude Code changelog",
       "big": false
     },
-    "https://openai.com/business/customer-stories/netomi-2026": {
-      "ts": "2026-11-30T08:00:00+00:00",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI News",
-      "big": false
-    },
     "https://mistral.ai/news/mistral-multimodal-embed/": {
       "ts": "2026-11-30T12:00:18+00:00",
       "title": "Introducing Mistral Multimodal Embed",
@@ -74,55 +67,6 @@
       "ts": "2026-11-30T11:03:11+00:00",
       "title": "Turning random product clips into a $2,500 ad with <b>Manus AI</b> is crazy - YouTube",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DIa8IdmjM86U&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0jvB-WQIOVhni-CJBYZL_y",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:17703837507929572040": {
-      "ts": "2026-11-30T10:20:30+00:00",
-      "title": "Hasindu Tech School - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/channel/UCbL_b_R8gQIpcNJqFBgQgWA&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2XnHpsHi9V9B5klEehyr52",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15197417879329607206": {
-      "ts": "2026-11-30T09:14:29+00:00",
-      "title": "Katrina Dargel's Post - <b>Manus AI</b> - LinkedIn",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/katrinadargel_come-join-me-this-thursday-in-santa-monica-activity-7532920520413970432-3hwD&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2F2ThptHBjYXgVH-LuCxPz",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15658719820299945616": {
-      "ts": "2026-11-30T08:26:00+00:00",
-      "title": "이 AI, 내가 원하던 대로 완전 미쳐버렸어  ⁉️#ManusCreator#ManusPartner#manus",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DgWTHyTz5wu/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1RmqguaQnY0SUWSBj5Hfmr",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:4370864443875018675": {
-      "ts": "2026-11-30T07:46:03+00:00",
-      "title": "이 AI, 내가 원하던 대로 완전 미쳐버렸어  ⁉️#ManusCreator#ManusPartner#<b>manus #AI</b>",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/QcNGgEdijNo&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1duWgyrwV0MhJiu1w9y8Xt",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15264310416443220517": {
-      "ts": "2026-11-30T05:32:25+00:00",
-      "title": "<b>Manus Ai</b> - Apex Access | Digital Services &amp; Subscriptions",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://apexaccess.site/product/manus-ai&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2nRp66QOzFEyQ3Z7I1Fn4I",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:17015492216429220482": {
-      "ts": "2026-11-30T05:02:39+00:00",
-      "title": "The Complete Guide to <b>Manus AI</b> &amp; Meta Advertising in 2026 | Boudofi AI Guides",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://boudofi.com/en/category/ai/manus-meta-ads-guide/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw255FYA6wXoIJxlKAy1wk2Z",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:2579292778568532395": {
-      "ts": "2026-11-30T05:02:24+00:00",
-      "title": "Google I/O 2026 Breakthroughs: Veo, Gemini 2.0 &amp; Workspace AI | Boudofi AI Guides",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://boudofi.com/en/category/ai/google-io-2026-summary/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0KMpVA6yd3DSnv6phZM4NG",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -6075,7 +6019,56 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/aiinvitecodes/comments/1yw7a58/romily_ai_chat_get_100_free_gems_stories_are/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw04sKep5TyEmCEmAsc6Jai3",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:4360055183458920383": {
+      "ts": "2026-12-30T07:26:25+00:00",
+      "title": "Articles - Manus",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://manus.im/blog/collections/articles&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1ncAzMc3e-LbbtRXkrvFvn",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11741196598493282591": {
+      "ts": "2026-12-30T05:55:45+00:00",
+      "title": "<b>Manus AI</b> can now keep working while you sleep. Its new Persistent Mode builds, tests and ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/JulianGoldieSEO/status/2138144097948893619/video/1&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1io8FN6wZSJt69LuShuOuA",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10446911889787363605": {
+      "ts": "2026-12-30T04:21:34+00:00",
+      "title": "AI Automation Tools: What to Use and Check - KnowYourTool",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://knowyourtool.com/productivity/automation/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0nmSF447Q8DsuxUfyAaY5i",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:7310463112442911601": {
+      "ts": "2026-12-30T02:42:45+00:00",
+      "title": "<b>Manus AI</b> vs Google Gemini Agent (2027): Compared - Incredible.one",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.incredible.one/blog/manus-vs-google-gemini-agent&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2HxnPT5WzhX-_M3CnE2KnX",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:13851658475686712360": {
+      "ts": "2026-12-30T02:32:07+00:00",
+      "title": "Manus down today? Current problems and outages of manus.im - UpdownRadar",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://updownradar.com/status/manus.im&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2uAvd98NmW8icgC7g0weGy",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2873099134358636840": {
+      "ts": "2026-12-30T01:36:35+00:00",
+      "title": "AI &amp; Emerging Technology - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLaK9TEanKQok&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1vLA948ZVi2MylH9DVkxcP",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:18055436436870529893": {
+      "ts": "2026-12-29T20:34:05+00:00",
+      "title": "<b>Manus AI</b> Latest Version Free Download 2025 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLDF4TJJ0xoj8&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1IIIplZhaYwlDTR_h4G4ju",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
     }
   },
-  "last_digest_date": "2026-12-29"
+  "last_digest_date": "2026-12-30"
 }
