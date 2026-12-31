@@ -21,13 +21,6 @@
       "source": "Google DeepMind News",
       "big": false
     },
-    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/": {
-      "ts": "2026-12-01T12:00:23+00:00",
-      "title": "Voxtral Transcribe 3: Under the hood.",
-      "link": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
-      "source": "Mistral AI News",
-      "big": false
-    },
     "tag:google.com,2013:googlealerts/feed:609144777865736054": {
       "ts": "2026-12-01T17:36:58+00:00",
       "title": "From cap tables to courtrooms: The 50 Asian founders who defined 2026 - E27.co",
@@ -46,48 +39,6 @@
       "ts": "2026-12-01T15:38:53+00:00",
       "title": "My left hand is just holding Space to keep the pen active and you can do it without it as well!!! Just ...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DgY5M59CJfP/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw15GFdjbcmdoh5I7ny9p6iG",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:1956020142289459488": {
-      "ts": "2026-12-01T15:05:27+00:00",
-      "title": "Comment &quot;BUSINESS&quot; and I'll send you the full game-building process - Instagram",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DgaQU76OEnt/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3eWVxA_dycODAIcVFgX9pY",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:2804012064961867699": {
-      "ts": "2026-12-01T11:55:05+00:00",
-      "title": "Turning Our Friend Into a Game Character at the <b>Manus AI</b> Buildathon - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DYP9IaWKU3J0&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw287s6A-zX5TSHuQ_9GpuGX",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15710782814393943221": {
-      "ts": "2026-12-01T09:36:09+00:00",
-      "title": "<b>Manus ai</b> Beginners Tutorial - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLA3yk7yK5Lvg&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0-LGJvgeB7BU99UskNxic9",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:2842122838296417975": {
-      "ts": "2026-12-01T08:52:57+00:00",
-      "title": "Manus credits reset on UTC (6:00 PM CST), which wiped my November balance and burned ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/AI_Agents/comments/1y9y26a/heads_up_for_us_users_manus_credits_reset_on_utc/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3flXniiAUPdU33IbL5YLww",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:7397552781268430293": {
-      "ts": "2026-12-01T08:01:05+00:00",
-      "title": "Apply for Brand &amp; Visual Designer | Careers at Manus",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://careers.manus.im/en/apply/9c41fba2-4e16-4b38-b61c-9fa704d6d91b&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw07WwSMqlXrzR88TnTYfpDr",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:11037466539390571544": {
-      "ts": "2026-12-01T07:24:12+00:00",
-      "title": "Kimi's Dev Rel Lead Quits, Now Lists Anthropic in X Bio - FourWeekMBA",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://fourweekmba.com/ai-kimis-dev-rel-lead-quits-now-lists-anthropic-in-x-bio/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0TwZP1-0A3eXzVZAntyR8y",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
@@ -6026,7 +5977,70 @@
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPL2A2W8J43SOqkeNlO7nehjMr4dMZR5KC5&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3dMKZ40FM5E0Xc_VrUMc5t",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1562219184011316788": {
+      "ts": "2026-12-31T10:03:55+00:00",
+      "title": "How To Create A WordPress Website Using <b>Manus AI</b> (Full Guide) - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DqwixHp9OPq0&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0BxzBXFIzLsnyYDOT7jks0",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:10951951598590860361": {
+      "ts": "2026-12-31T09:11:25+00:00",
+      "title": "<b>Manus AI</b> Singapore: Who Owns It, What It Does, Price - SCALR",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://scalr.sg/blog/manus-ai-singapore/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2KuJe8jyHYRKueznrGw6vg",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15782141983860791951": {
+      "ts": "2026-12-31T08:58:18+00:00",
+      "title": "Manus Pricing Explained: Plans, Credits and Real Monthly Costs | Superkind",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://superkind.ai/blog/manus-pricing&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1-9o38ahNZmA89TeJWoBjI",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:12369910564812775822": {
+      "ts": "2026-12-31T07:47:42+00:00",
+      "title": "solo FDE -&gt; PM at Manus &gt; Launched my own AI consulting… | Chenran Ning - LinkedIn",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.linkedin.com/posts/chenran-ning_2026-built-ai-video-product-started-my-activity-7544044976155062272-0nmO&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3iEpF_wk0UTahtHbkFVTwY",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": true
+    },
+    "tag:google.com,2013:googlealerts/feed:10509072387946244035": {
+      "ts": "2026-12-31T07:46:12+00:00",
+      "title": "Manus 2.0 Just Dropped A Crazy Feature. #trending #ai #newfeature - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/M4jYSMVdSY0&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0xdlpCF80ZGRmw8gumJLtb",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2405545544394875126": {
+      "ts": "2026-12-31T07:29:31+00:00",
+      "title": "How to Connect <b>Manus AI</b> to Bitrix24 CRM (No Code) | KEEN MCP Setup Tutorial - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DIGQ7OOaXflo&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0FMtSQDeMy-S7VrbKdyo1z",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1855374302435894406": {
+      "ts": "2026-12-31T06:40:37+00:00",
+      "title": "<b>Manus AI</b> statistics and Facts 2025 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/bp6cykvlojE&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2G2dk984rU6ntwYl8blVYY",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15853748075627990169": {
+      "ts": "2026-12-31T06:39:41+00:00",
+      "title": "What if you could ask AI to build a website and get a working site instead of a step-by ... - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DhmkuC8EZ8c/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3iDcXAJHiaTXdD_-67JsZY",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:153332809595178556": {
+      "ts": "2026-12-30T22:58:50+00:00",
+      "title": "<b>Manus AI</b> Latest Version Free Download 2026 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLC-JR-Uq-cJw&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw013T9OL1cXNyya03lTkZGQ",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
     }
   },
-  "last_digest_date": "2026-12-30"
+  "last_digest_date": "2026-12-31"
 }
