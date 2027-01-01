@@ -1,47 +1,5 @@
 {
   "seen": {
-    "f97e189b3f93ede2": {
-      "ts": "2026-12-01T22:18:52+00:00",
-      "title": "2.1.334",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-334",
-      "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://claude.com/blog/run-claude-on-premises-via-AWS-AI-factories": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "Run Claude on premises via AWS AI Factories",
-      "link": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
-      "source": "Claude Blog",
-      "big": false
-    },
-    "https://claude.com/blog/new-ways-to-build-with-claude-on-aws": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "New ways to build with Claude on AWS",
-      "link": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
-      "source": "Claude Blog",
-      "big": false
-    },
-    "https://claude.com/blog/claude-managed-agents-for-amazon-bedrock": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
-      "link": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-      "source": "Claude Blog",
-      "big": true
-    },
-    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "Bringing dots to more people in ChatGPT",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
-      "link": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
     "https://mistral.ai/news/keyrings-textorca-watermark/": {
       "ts": "2026-12-02T10:46:44+00:00",
       "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
@@ -62,20 +20,6 @@
       "link": "https://mistral.ai/news/glm-5-4",
       "source": "Mistral AI News",
       "big": true
-    },
-    "https://windsurf.com/changelog#3.16.11#3.16.11": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "Windsurf 3.16.11",
-      "link": "https://docs.devin.ai/desktop/changelog#v3-16-11",
-      "source": "Windsurf Changelog",
-      "big": false
-    },
-    "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "Letter from the CEO: Building the new Groq as the fast AI cloud",
-      "link": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud",
-      "source": "Groq Blog",
-      "big": false
     },
     "tag:google.com,2013:googlealerts/feed:7614409166816214814": {
       "ts": "2026-12-02T14:12:04+00:00",
@@ -133,60 +77,11 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:11764954700302981235": {
-      "ts": "2026-12-02T01:50:04+00:00",
-      "title": "The museum statue went full mystery mode… and Milo was ready for some *well-deserved ...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DgZ2-0KTvVM/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw22scH4zbCJDvEEgrxKcabA",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:6377088428520556573": {
-      "ts": "2026-12-02T00:48:53+00:00",
-      "title": "Frontier Friend - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/channel/UCcU_wZCYTqGf4AemJmmPvQA/about&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0voFm_BWIjxu215rZdEMQX",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:15254391687894567496": {
-      "ts": "2026-12-02T00:21:35+00:00",
-      "title": "Product Manager: AI Agent Launchpad &amp; Crypto Growth | Singapore | JobLeads.com",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jobleads.com/sg/job/product-manager-ai-agent-launchpad-crypto-growth--singapore--ea8e71f37d4072c44924dcca99aa18425&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0dgRKAiN6iMvVJt_SgNOMd",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": true
-    },
-    "tag:google.com,2013:googlealerts/feed:15282310575703754193": {
-      "ts": "2026-12-01T23:19:05+00:00",
-      "title": "Best AI Agents AI Tools (2026) — Real User Ratings | GiggleNode",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://gigglenode.com/category/agents&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0ABtk3hJNWI15qlRDUzgvw",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13363317005632319095": {
-      "ts": "2026-12-01T22:48:58+00:00",
-      "title": "ToolsAI — The Universal AI &amp; Tech Directory",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.astrotter.in/%3Fcategory%3DAutonomous%2BAgents&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0mvJCnjtL7d5-U85TsqiB6",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:10209533141723611678": {
-      "ts": "2026-12-01T21:46:21+00:00",
-      "title": "Manus Alternative for Market Research (Honest Review) - BigIdeasDB",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://bigideasdb.com/manus-alternative&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw22ygnAGLIPm8GZN38hnQ5P",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
     "64f49c7d9b5b85cc": {
       "ts": "2026-12-03T00:23:43+00:00",
       "title": "2.1.335",
       "link": "https://code.claude.com/docs/en/changelog#2-1-335",
       "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "source": "Anthropic News",
       "big": false
     },
     "https://claude.com/blog/understanding-the-business-value-of-claude-code": {
@@ -224,13 +119,6 @@
       "source": "OpenAI News",
       "big": false
     },
-    "https://openai.com/index/expanding-our-salesforce-partnership": {
-      "ts": "2026-12-02T01:05:00+00:00",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI News",
-      "big": false
-    },
     "https://openai.com/index/joint-statement-post-quantum-cryptography": {
       "ts": "2026-12-02T08:00:00+00:00",
       "title": "Joint statement on transition to post-quantum cryptography",
@@ -238,31 +126,10 @@
       "source": "OpenAI News",
       "big": false
     },
-    "https://openai.com/business/customer-stories/godaddy": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "link": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI News",
-      "big": false
-    },
-    "https://openai.com/business/customer-stories/momentic": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "Momentic builds software tests that adapt as products change",
-      "link": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI News",
-      "big": false
-    },
     "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/": {
       "ts": "2026-12-03T00:00:00+00:00",
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "link": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
-    "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/": {
-      "ts": "2026-12-02T00:00:00+00:00",
-      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
-      "link": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
       "source": "Google Developers Blog - AI",
       "big": false
     },
@@ -6038,6 +5905,48 @@
       "ts": "2026-12-30T17:55:09+00:00",
       "title": "Creator App Drop Landing Page — Modello gratuito | Manus",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://manus.im/it/marketplace/templates/creator-app-drop-landing-page&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1dIaGJOakhrWhXDWuijaII",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:14965604344030283727": {
+      "ts": "2026-12-31T22:04:52+00:00",
+      "title": "What if AI could take a project from your first request to a finished website or report ... - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DhoMVq2oFpJ/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0-lBWT3Km4kIxL4S-1QrWa",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:1936620082472302923": {
+      "ts": "2026-12-31T21:40:24+00:00",
+      "title": "<b>Manus AI</b> statistics and Facts 2025 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/QWYzaR-uiLE&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0I2ce0GUhB7kBJk9q-1NtB",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:11518902892259994235": {
+      "ts": "2026-12-31T21:32:13+00:00",
+      "title": "What if AI could take a project from your first request to a finished website or report? - Threads",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.threads.com/%40schemawriter.ai/video/DhoMVTvheJh/video-what-if-ai-could-take-a-project-from-your-first-request-to-a-finished-website/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3dBsCbjHW-XUNiAb7Lcs8F",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:15603119437356655525": {
+      "ts": "2026-12-31T21:30:13+00:00",
+      "title": "What if you could hand AI a project instead of asking it for advice? Launched in March 2025 ...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DhoL7AxmkNm/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0YdXxb78XKIa8ttCDVVvhi",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": true
+    },
+    "tag:google.com,2013:googlealerts/feed:3884637002954602600": {
+      "ts": "2026-12-31T18:23:16+00:00",
+      "title": "<b>Manus AI</b> Latest Version Free Download 2025 - YouTube",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/playlist%3Flist%3DPLPYZAi3qGN3k&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2ZNk96j-XOfV4UgZe2onzf",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:2217550038852758934": {
+      "ts": "2026-12-31T09:10:34+00:00",
+      "title": "Manus vs v0 (2026) - Shyft AI",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://shyft.ai/tools/compare/manus-vs-v0&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw1kvDoFJx6kwBfsNgQvUzNq",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
