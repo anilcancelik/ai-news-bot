@@ -1,19 +1,5 @@
 {
   "seen": {
-    "64f49c7d9b5b85cc": {
-      "ts": "2026-12-03T00:23:43+00:00",
-      "title": "2.1.335",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-335",
-      "source": "Claude Code changelog",
-      "big": false
-    },
-    "https://claude.com/blog/understanding-the-business-value-of-claude-code": {
-      "ts": "2026-12-03T00:00:00+00:00",
-      "title": "Understanding the business value of Claude Code",
-      "link": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-      "source": "Claude Blog",
-      "big": false
-    },
     "https://openai.com/index/how-we-measure-alignment": {
       "ts": "2026-12-03T12:00:00+00:00",
       "title": "How we measure alignment",
@@ -26,13 +12,6 @@
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "link": "https://openai.com/business/customer-stories/intuit",
       "source": "OpenAI News",
-      "big": false
-    },
-    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/": {
-      "ts": "2026-12-03T00:00:00+00:00",
-      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
-      "link": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "source": "Google Developers Blog - AI",
       "big": false
     },
     "https://mistral.ai/news/mistral-crash-dynamics/": {
@@ -154,34 +133,6 @@
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     },
-    "tag:google.com,2013:googlealerts/feed:846823683965293818": {
-      "ts": "2026-12-03T03:21:40+00:00",
-      "title": "AI Nate - YouTube",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/%40AI-Nate-SA/playlists&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2PZ5pbNGcGoRP6umlDISsM",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:16618695708381966700": {
-      "ts": "2026-12-03T02:23:07+00:00",
-      "title": "Pelajari Keusahawanan | StudyRaid",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://app.studyraid.com/ms/search%3Fcategories%3D46&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw3frRM_eCVYMChvnwu8dKP9",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:2547912404028936135": {
-      "ts": "2026-12-03T01:20:25+00:00",
-      "title": "usage.teamStatistic - Manus API",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://open.manus.ai/docs/v2/usage.teamStatistic&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0jre4kOz9O1AjmrcxWUfv-",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "tag:google.com,2013:googlealerts/feed:13483528530256214705": {
-      "ts": "2026-12-02T23:52:47+00:00",
-      "title": "Nigeria launches 90,000km fibre rollout in Katsina as search for $1.2bn funding continues",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://technext24.com/news/nigeria-90000-km-fibre-rollout-in-katsina/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0eTBR00G8Cunacbpy0_4vt",
-      "source": "Google Alert - \"Manus AI\"",
-      "big": true
-    },
     "40e356f7df1b4cb5": {
       "ts": "2026-12-03T20:22:06+00:00",
       "title": "2.1.336",
@@ -194,20 +145,6 @@
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "link": "https://openai.com/business/customer-stories/pillsbury",
       "source": "OpenAI News",
-      "big": false
-    },
-    "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/": {
-      "ts": "2026-12-03T00:00:00+00:00",
-      "title": "Catch token misuse with Agent Anomaly Detection",
-      "link": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
-      "source": "Google Developers Blog - AI",
-      "big": false
-    },
-    "https://windsurf.com/changelog#3.16.16#3.16.16": {
-      "ts": "2026-12-03T00:00:00+00:00",
-      "title": "Windsurf 3.16.16",
-      "link": "https://docs.devin.ai/desktop/changelog#v3-16-16",
-      "source": "Windsurf Changelog",
       "big": false
     },
     "tag:google.com,2013:googlealerts/feed:7650578376313738620": {
@@ -313,13 +250,6 @@
       "title": "Bitcoin fell 14 percent to a two-year low. No one has shown a quantum computer can break it",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://astig.ph/bitcoin-quantum-warning-two-year-low-2026/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw2YNdOXrMpXZ73Iit2PTCQl",
       "source": "Google Alert - \"Manus AI\"",
-      "big": false
-    },
-    "https://www.anthropic.com/research/honeytokens": {
-      "ts": "2026-12-03T00:00:00+00:00",
-      "title": "Containing AI agents with honeytokens",
-      "link": "https://www.anthropic.com/research/honeytokens",
-      "source": "Claude Blog",
       "big": false
     },
     "https://openai.com/index/expanding-ai-access-california-government": {
@@ -5982,6 +5912,13 @@
       "ts": "2026-12-31T23:41:34+00:00",
       "title": "Portal Ai Founders - Instagram",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/portal-ai-founders/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw130IN1wgiBRH7V0jjum6JH",
+      "source": "Google Alert - \"Manus AI\"",
+      "big": false
+    },
+    "tag:google.com,2013:googlealerts/feed:16140530396444642634": {
+      "ts": "2027-01-01T09:39:38+00:00",
+      "title": "Shield Ai Founders - Instagram",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/popular/shield-ai-founders/&ct=ga&cd=CAIyGjljNjk2MzI4MGY5OTE1YWQ6Y29tOmVuOlVT&usg=AOvVaw0r6x0_L3tnZi-c7Hs-wdkp",
       "source": "Google Alert - \"Manus AI\"",
       "big": false
     }
